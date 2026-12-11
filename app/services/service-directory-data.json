@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/adoption-follow-up",
+        "title": "Adoption follow up support",
+        "image": "/refresh-20261113/service4.webp"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/business-review-preparation",
+        "title": "Business review preparation",
+        "image": "/refresh-20261113/service3.webp"
+      },
+      {
+        "path": "/services/escalation-coordination",
+        "title": "Escalation coordination",
+        "image": "/refresh-20261113/service6.webp"
+      },
+      {
+        "path": "/services/knowledge-operations",
+        "title": "Knowledge operations",
+        "image": "/refresh-20261113/service5.webp"
+      },
+      {
+        "path": "/services/renewal-coordination",
+        "title": "Renewal coordination support",
+        "image": "/refresh-20261113/service7.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/customer-communication-workflow",
+        "title": "Customer Communication Workflow Design",
+        "image": "/service-photos/customer-communication-workflow.webp"
+      },
+      {
+        "path": "/services/customer-feedback-operations",
+        "title": "Customer feedback operations",
+        "image": "/refresh-20261113/service8.webp"
+      },
+      {
+        "path": "/services/customer-health-operations",
+        "title": "Customer health operations",
+        "image": "/refresh-20261113/service2.webp"
+      },
+      {
+        "path": "/services/customer-journey-mapping",
+        "title": "Customer Journey Mapping Services",
+        "image": "/service-photos/customer-journey-mapping.webp"
+      },
+      {
+        "path": "/services/customer-onboarding-support",
+        "title": "Customer onboarding support",
+        "image": "/refresh-20261113/service1.webp"
+      },
+      {
+        "path": "/services/customer-segmentation",
+        "title": "Customer Segmentation and Prioritization",
+        "image": "/service-photos/customer-segmentation.webp"
+      },
+      {
+        "path": "/services/customer-success-automation",
+        "title": "Customer Success Automation Tools Support",
+        "image": "/service-photos/customer-success-automation.webp"
+      },
+      {
+        "path": "/services/customer-success-communication-standards",
+        "title": "Customer Success Communication Standards",
+        "image": "/service-photos/customer-success-communication-standards.webp"
+      },
+      {
+        "path": "/services/customer-success-metrics-dashboard",
+        "title": "Customer Success Metrics Dashboard",
+        "image": "/service-photos/customer-success-metrics-dashboard.webp"
+      },
+      {
+        "path": "/services/customer-success-reporting",
+        "title": "Customer Success Reporting Services",
+        "image": "/service-photos/customer-success-reporting.webp"
+      },
+      {
+        "path": "/services/customer-success-risk-assessment",
+        "title": "Customer Success Risk Assessment",
+        "image": "/service-photos/customer-success-risk-assessment.webp"
+      },
+      {
+        "path": "/services/customer-success-task-management",
+        "title": "Customer Success Task Management",
+        "image": "/service-photos/customer-success-task-management.webp"
+      },
+      {
+        "path": "/services/customer-success-team-collaboration",
+        "title": "Customer Success Team Collaboration Platform Support",
+        "image": "/service-photos/customer-success-team-collaboration.webp"
+      },
+      {
+        "path": "/services/customer-success-training",
+        "title": "Customer Success Training Programs",
+        "image": "/service-photos/customer-success-training.webp"
+      }
+    ]
+  }
+]
