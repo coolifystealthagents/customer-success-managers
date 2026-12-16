@@ -32,5 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       data-domain="customersuccessmanagers.com"
       strategy="afterInteractive"
     />
-  </body></html>;
+  <Reader17 /></body></html>;
 }
+
+import Reader17 from "./Reader17";
