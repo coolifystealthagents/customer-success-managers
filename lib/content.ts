@@ -1,9 +1,10 @@
 import { site } from './site';
+import { december18BlogPosts } from './december18-blog';
 import type { BlogPost, ResearchPost } from './types';
 
 // Existing editorial content removed at the site owner's request on 2026-11-26.
-// Git history preserves the previous registry for recovery.
-export const blogPosts: BlogPost[] = [];
+// Current editorial batches are registered here.
+export const blogPosts: BlogPost[] = [...december18BlogPosts];
 export const researchPosts: ResearchPost[] = [];
 
 export const nav = [

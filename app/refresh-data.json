@@ -516,7 +516,16 @@
       "position": "50% 50%"
     }
   ],
-  "blog": [],
+  "blog": [
+    {
+      "slug": "customer-onboarding",
+      "title": "customer onboarding",
+      "description": "Explore the essentials of customer onboarding, including practical steps, challenges, and best practices to enhance customer success.",
+      "category": "Customer Onboarding",
+      "date": "2026-12-18",
+      "image": "/thumbnails/december-18/customer-onboarding.png"
+    }
+  ],
   "research": [],
   "photos": {
     "home": {
