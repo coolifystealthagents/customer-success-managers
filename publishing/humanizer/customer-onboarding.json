@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/customer-onboarding.before.md",
+  "before_sha256": "61740c028f707f3a1bf17a6c3fc971d21aec6fa13b149f6013bd848906763e09",
+  "audit_path": "publishing/humanizer/customer-onboarding.audit.md",
+  "final_sha256": "3549c1a4e7f4774d1f87188528d88cf502bed1cf7699a0021d276ff526669c7b",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "customer onboarding",
+    "Introduction to Customer Onboarding",
+    "Key Steps in the Onboarding Process",
+    "Common Challenges and Solutions",
+    "Best Practices for Effective Onboarding",
+    "Tools and Software to Support Onboarding",
+    "Common questions",
+    "What is customer onboarding?",
+    "Why is onboarding important?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
