@@ -5,6 +5,7 @@ import { site } from '@/lib/site';
 import type { ArticleSection, FAQ } from '@/lib/types';
 
 type Source = { label: string; url: string; publisher?: string };
+type BannerCopy = { eyebrow: string; heading: string; body: string };
 type Props = {
   kind: 'Blog' | 'Research';
   slug: string;
@@ -20,6 +21,7 @@ type Props = {
   sources: Source[];
   relatedService?: string;
   relatedArticles: { href: string; label: string }[];
+  banners?: { top: BannerCopy; middle: BannerCopy; bottom: BannerCopy };
 };
 
 export function headingId(value: string) {
@@ -57,6 +59,21 @@ function ArticleBanner({ eyebrow, heading, body }: { eyebrow: string; heading: s
 export function EditorialArticle(props: Props) {
   const segment = props.kind.toLowerCase();
   const canonical = `https://${site.domain}/${segment}/${props.slug}`;
+  const topBanner = props.banners?.top ?? {
+    eyebrow: 'Plan the first customer win',
+    heading: 'Make the first week easier to follow.',
+    body: 'Bring your current onboarding steps. We will help you map the handoff, owners, and first check-in.',
+  };
+  const middleBanner = props.banners?.middle ?? {
+    eyebrow: 'Fix the step where customers pause',
+    heading: 'Trace one blocked onboarding handoff.',
+    body: 'We will help your team name the gap, the owner, and the next clear step.',
+  };
+  const bottomBanner = props.banners?.bottom ?? {
+    eyebrow: 'Apply this to your customer journey',
+    heading: 'Define a support role with visible boundaries.',
+    body: 'Bring one recurring workflow. We will help map the approved inputs, review owner, evidence, and escalation points.',
+  };
   const toc = [
     ...props.sections.map((s) => ({ id: headingId(s.heading), label: s.heading })),
     ...(props.methodology?.length ? [{ id: 'methodology', label: 'Methodology' }] : []),
@@ -138,23 +155,30 @@ export function EditorialArticle(props: Props) {
             <p>{props.keyTakeaway}</p>
           </div>
           <ArticleToc items={toc} mobile />
-          <ArticleBanner
-            eyebrow="Plan the first customer win"
-            heading="Make the first week easier to follow."
-            body="Bring your current onboarding steps. We will help you map the handoff, owners, and first check-in."
-          />
+          <ArticleBanner {...topBanner} />
           {props.sections.map((section, index) => (
             <Fragment key={section.heading}>
               <section>
                 <h2 id={headingId(section.heading)}>{section.heading}</h2>
                 {section.paragraphs.map((p) => <p key={p}>{renderInline(p)}</p>)}
+                {section.table && (
+                  <div className="table-scroll">
+                    <table>
+                      {section.table.caption && <caption>{section.table.caption}</caption>}
+                      <thead>
+                        <tr>{section.table.headers.map((header) => <th key={header} scope="col">{header}</th>)}</tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row) => (
+                          <tr key={row.join('|')}>{row.map((cell, cellIndex) => <td key={cellIndex}>{renderInline(cell)}</td>)}</tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
               </section>
               {index === middleIndex && (
-                <ArticleBanner
-                  eyebrow="Fix the step where customers pause"
-                  heading="Trace one blocked onboarding handoff."
-                  body="We will help your team name the gap, the owner, and the next clear step."
-                />
+                <ArticleBanner {...middleBanner} />
               )}
             </Fragment>
           ))}
@@ -192,11 +216,7 @@ export function EditorialArticle(props: Props) {
               ))}
             </ul>
           </section>
-          <ArticleBanner
-            eyebrow="Apply this to your customer journey"
-            heading="Define a support role with visible boundaries."
-            body="Bring one recurring workflow. We will help map the approved inputs, review owner, evidence, and escalation points."
-          />
+          <ArticleBanner {...bottomBanner} />
         </article>
         <aside className="article-rail" aria-label="Article resources">
           <ArticleToc items={toc} />

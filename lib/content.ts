@@ -1,10 +1,11 @@
 import { site } from './site';
 import { december18BlogPosts } from './december18-blog';
+import { december19BlogPosts } from './december19-blog';
 import type { BlogPost, ResearchPost } from './types';
 
 // Existing editorial content removed at the site owner's request on 2026-11-26.
 // Current editorial batches are registered here.
-export const blogPosts: BlogPost[] = [...december18BlogPosts];
+export const blogPosts: BlogPost[] = [...december19BlogPosts, ...december18BlogPosts];
 export const researchPosts: ResearchPost[] = [];
 
 export const nav = [

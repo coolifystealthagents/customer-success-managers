@@ -48,6 +48,13 @@ html, body { overflow-x: clip !important; }
   .article-shell .article-rail { position:static; height:auto; max-height:none; overflow:visible; padding-right:0; }
   .article-rail .rail-card:first-child { display:none; }
 }
+@media (min-width:951px) {
+  .article-shell .article-rail { gap:.7rem; }
+  .article-shell .article-rail .rail-card { gap:.45rem; padding:.8rem .95rem; font-size:.82rem; line-height:1.45; }
+  .article-shell .article-rail .rail-card > * { margin:0; }
+  .article-shell .article-rail .rail-card .eyebrow { font-size:.68rem; line-height:1.35; }
+  .article-shell .article-rail .rail-cta .button { min-height:46px; padding:.65rem .9rem; font-size:.82rem; }
+}
 @media (max-width:760px) {
   .owner-sheet-banner .article-banner-panel { grid-template-columns:minmax(0,1fr); gap:1rem; padding:1.4rem; }
   .owner-sheet-banner .owner-sheet-banner-button { width:100%; justify-self:stretch; }

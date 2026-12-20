@@ -518,6 +518,14 @@
   ],
   "blog": [
     {
+      "slug": "customer-success-operations",
+      "title": "customer success operations",
+      "description": "A comprehensive blog explaining customer success operations, its role in enhancing customer success teams, and guidance on transitioning to a CS Ops framework.",
+      "category": "Customer Success Operations",
+      "date": "2026-12-19",
+      "image": "/thumbnails/december-19/customer-success-operations.png"
+    },
+    {
       "slug": "customer-onboarding",
       "title": "customer onboarding",
       "description": "Explore the essentials of customer onboarding, including practical steps, challenges, and best practices to enhance customer success.",
