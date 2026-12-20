@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/customer-success-operations.before.md",
+  "before_sha256": "e4ea573d0b27c8256f8b42d2905587d74af01d998a364e2a1e7920bd6c605a96",
+  "audit_path": "publishing/humanizer/customer-success-operations.audit.md",
+  "final_sha256": "addad89c1729adfdc3db77c2641b3d882c8b9f047f87ac80144c1c698cb03b4c",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "customer success operations",
+    "What is customer success operations?",
+    "Roles and responsibilities in CS Ops",
+    "Tools and technologies used in CS Ops",
+    "Benefits of implementing CS Ops",
+    "Transitioning from customer success to CS Ops",
+    "Common questions",
+    "What is customer success operations?",
+    "Do I need a CS Ops role?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
