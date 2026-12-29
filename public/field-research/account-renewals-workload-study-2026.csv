@@ -1,0 +1,907 @@
+Series,Occupation,Question,Answer,Value,N,Period,Lower bound,Upper bound,Source URL
+Occupations (%),Chief Executives,Contact With Others,Constant contact with others,67.27,37,08/2023,42.8872,84.9023,https://www.onetonline.org/link/details/11-1011.00
+Occupations (%),Chief Sustainability Officers,Contact With Others,Constant contact with others,51.85,27,08/2021,,,https://www.onetonline.org/link/details/11-1011.03
+Occupations (%),General and Operations Managers,Contact With Others,Constant contact with others,75.87,22,08/2023,43.5045,92.7715,https://www.onetonline.org/link/details/11-1021.00
+Occupations (%),Advertising and Promotions Managers,Contact With Others,Constant contact with others,61.37,17,08/2026,30.8219,84.9971,https://www.onetonline.org/link/details/11-2011.00
+Occupations (%),Sales Managers,Contact With Others,Constant contact with others,85.71,21,08/2025,,,https://www.onetonline.org/link/details/11-2022.00
+Occupations (%),Public Relations Managers,Contact With Others,Constant contact with others,58.33,36,08/2026,,,https://www.onetonline.org/link/details/11-2032.00
+Occupations (%),Fundraising Managers,Contact With Others,Constant contact with others,95.98,16,08/2025,72.2371,99.5445,https://www.onetonline.org/link/details/11-2033.00
+Occupations (%),Administrative Services Managers,Contact With Others,Constant contact with others,55.4,45,07/2017,36.9556,72.4649,https://www.onetonline.org/link/details/11-3012.00
+Occupations (%),Facilities Managers,Contact With Others,Constant contact with others,80.3,34,08/2024,58.0991,92.2945,https://www.onetonline.org/link/details/11-3013.00
+Occupations (%),Security Managers,Contact With Others,Constant contact with others,60.0,20,08/2025,,,https://www.onetonline.org/link/details/11-3013.01
+Occupations (%),Computer and Information Systems Managers,Contact With Others,Constant contact with others,57.94,21,07/2016,23.0099,86.3961,https://www.onetonline.org/link/details/11-3021.00
+Occupations (%),Financial Managers,Contact With Others,Constant contact with others,36.53,22,08/2022,12.8692,69.1672,https://www.onetonline.org/link/details/11-3031.00
+Occupations (%),Treasurers and Controllers,Contact With Others,Constant contact with others,64.0,25,08/2026,,,https://www.onetonline.org/link/details/11-3031.01
+Occupations (%),Investment Fund Managers,Contact With Others,Constant contact with others,51.17,29,07/2014,32.9498,69.0842,https://www.onetonline.org/link/details/11-3031.03
+Occupations (%),Industrial Production Managers,Contact With Others,Constant contact with others,72.01,45,08/2021,54.3575,84.7526,https://www.onetonline.org/link/details/11-3051.00
+Occupations (%),Quality Control Systems Managers,Contact With Others,Constant contact with others,83.85,21,08/2022,58.3031,95.0703,https://www.onetonline.org/link/details/11-3051.01
+Occupations (%),Geothermal Production Managers,Contact With Others,Constant contact with others,54.54,17,07/2011,29.4690,77.4971,https://www.onetonline.org/link/details/11-3051.02
+Occupations (%),Biofuels Production Managers,Contact With Others,Constant contact with others,70.76,20,07/2016,41.6990,89.1163,https://www.onetonline.org/link/details/11-3051.03
+Occupations (%),Biomass Power Plant Managers,Contact With Others,Constant contact with others,42.53,21,08/2020,22.0036,66.0051,https://www.onetonline.org/link/details/11-3051.04
+Occupations (%),Hydroelectric Production Managers,Contact With Others,Constant contact with others,54.84,28,07/2016,34.8851,73.3537,https://www.onetonline.org/link/details/11-3051.06
+Occupations (%),Purchasing Managers,Contact With Others,Constant contact with others,63.16,19,08/2023,,,https://www.onetonline.org/link/details/11-3061.00
+Occupations (%),Supply Chain Managers,Contact With Others,Constant contact with others,61.9,21,07/2017,,,https://www.onetonline.org/link/details/11-3071.04
+Occupations (%),Compensation and Benefits Managers,Contact With Others,Constant contact with others,47.62,21,08/2023,,,https://www.onetonline.org/link/details/11-3111.00
+Occupations (%),Human Resources Managers,Contact With Others,Constant contact with others,72.73,22,08/2025,,,https://www.onetonline.org/link/details/11-3121.00
+Occupations (%),Training and Development Managers,Contact With Others,Constant contact with others,57.14,28,08/2024,,,https://www.onetonline.org/link/details/11-3131.00
+Occupations (%),Construction Managers,Contact With Others,Constant contact with others,65.0,20,08/2025,,,https://www.onetonline.org/link/details/11-9021.00
+Occupations (%),"Education and Childcare Administrators, Preschool and Daycare",Contact With Others,Constant contact with others,75.0,48,08/2026,,,https://www.onetonline.org/link/details/11-9031.00
+Occupations (%),"Education Administrators, Kindergarten through Secondary",Contact With Others,Constant contact with others,86.88,42,08/2026,60.2864,96.6552,https://www.onetonline.org/link/details/11-9032.00
+Occupations (%),"Education Administrators, Postsecondary",Contact With Others,Constant contact with others,62.79,41,08/2018,43.2232,78.9088,https://www.onetonline.org/link/details/11-9033.00
+Occupations (%),Architectural and Engineering Managers,Contact With Others,Constant contact with others,63.52,20,08/2020,46.6603,77.6077,https://www.onetonline.org/link/details/11-9041.00
+Occupations (%),Biofuels/Biodiesel Technology and Product Development Managers,Contact With Others,Constant contact with others,37.21,36,07/2014,22.2480,55.1053,https://www.onetonline.org/link/details/11-9041.01
+Occupations (%),Food Service Managers,Contact With Others,Constant contact with others,94.38,34,08/2025,75.7859,98.9030,https://www.onetonline.org/link/details/11-9051.00
+Occupations (%),Gambling Managers,Contact With Others,Constant contact with others,79.07,28,08/2023,51.6395,93.0395,https://www.onetonline.org/link/details/11-9071.00
+Occupations (%),"Entertainment and Recreation Managers, Except Gambling",Contact With Others,Constant contact with others,74.1,30,08/2026,46.9452,90.2420,https://www.onetonline.org/link/details/11-9072.00
+Occupations (%),Lodging Managers,Contact With Others,Constant contact with others,89.2,15,07/2017,53.5523,98.3372,https://www.onetonline.org/link/details/11-9081.00
+Occupations (%),Medical and Health Services Managers,Contact With Others,Constant contact with others,82.14,28,08/2022,,,https://www.onetonline.org/link/details/11-9111.00
+Occupations (%),Natural Sciences Managers,Contact With Others,Constant contact with others,23.74,23,08/2021,6.8633,56.8079,https://www.onetonline.org/link/details/11-9121.00
+Occupations (%),Clinical Research Coordinators,Contact With Others,Constant contact with others,62.51,19,08/2021,35.1873,83.6586,https://www.onetonline.org/link/details/11-9121.01
+Occupations (%),Water Resource Specialists,Contact With Others,Constant contact with others,27.27,22,08/2020,,,https://www.onetonline.org/link/details/11-9121.02
+Occupations (%),Postmasters and Mail Superintendents,Contact With Others,Constant contact with others,95.92,28,07/2016,82.6391,99.1459,https://www.onetonline.org/link/details/11-9131.00
+Occupations (%),"Property, Real Estate, and Community Association Managers",Contact With Others,Constant contact with others,59.26,27,08/2026,,,https://www.onetonline.org/link/details/11-9141.00
+Occupations (%),Social and Community Service Managers,Contact With Others,Constant contact with others,71.92,24,08/2018,46.3468,88.3692,https://www.onetonline.org/link/details/11-9151.00
+Occupations (%),Emergency Management Directors,Contact With Others,Constant contact with others,54.55,22,08/2023,,,https://www.onetonline.org/link/details/11-9161.00
+Occupations (%),Funeral Home Managers,Contact With Others,Constant contact with others,85.31,20,08/2024,45.6186,97.5739,https://www.onetonline.org/link/details/11-9171.00
+Occupations (%),Fitness and Wellness Coordinators,Contact With Others,Constant contact with others,60.0,25,08/2022,,,https://www.onetonline.org/link/details/11-9179.01
+Occupations (%),Regulatory Affairs Managers,Contact With Others,Constant contact with others,39.13,23,08/2024,,,https://www.onetonline.org/link/details/11-9199.01
+Occupations (%),Compliance Managers,Contact With Others,Constant contact with others,69.47,26,08/2019,44.3005,86.6835,https://www.onetonline.org/link/details/11-9199.02
+Occupations (%),Loss Prevention Managers,Contact With Others,Constant contact with others,81.82,22,08/2019,,,https://www.onetonline.org/link/details/11-9199.08
+Occupations (%),Wind Energy Operations Managers,Contact With Others,Constant contact with others,58.43,21,08/2021,25.9169,84.9568,https://www.onetonline.org/link/details/11-9199.09
+Occupations (%),Wind Energy Development Managers,Contact With Others,Constant contact with others,34.87,19,07/2016,12.6741,66.3938,https://www.onetonline.org/link/details/11-9199.10
+Occupations (%),Brownfield Redevelopment Specialists and Site Managers,Contact With Others,Constant contact with others,40.91,22,08/2021,,,https://www.onetonline.org/link/details/11-9199.11
+Occupations (%),"Agents and Business Managers of Artists, Performers, and Athletes",Contact With Others,Constant contact with others,94.29,22,08/2020,76.7909,98.8006,https://www.onetonline.org/link/details/13-1011.00
+Occupations (%),"Buyers and Purchasing Agents, Farm Products",Contact With Others,Constant contact with others,78.11,13,08/2026,31.7177,96.4817,https://www.onetonline.org/link/details/13-1021.00
+Occupations (%),"Wholesale and Retail Buyers, Except Farm Products",Contact With Others,Constant contact with others,87.02,16,08/2026,54.7443,97.3800,https://www.onetonline.org/link/details/13-1022.00
+Occupations (%),"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Contact With Others,Constant contact with others,63.16,19,08/2025,,,https://www.onetonline.org/link/details/13-1023.00
+Occupations (%),"Claims Adjusters, Examiners, and Investigators",Contact With Others,Constant contact with others,71.52,46,08/2022,54.2516,84.1784,https://www.onetonline.org/link/details/13-1031.00
+Occupations (%),"Insurance Appraisers, Auto Damage",Contact With Others,Constant contact with others,95.69,22,07/2016,70.2802,99.5214,https://www.onetonline.org/link/details/13-1032.00
+Occupations (%),Environmental Compliance Inspectors,Contact With Others,Constant contact with others,60.0,20,08/2021,,,https://www.onetonline.org/link/details/13-1041.01
+Occupations (%),Equal Opportunity Representatives and Officers,Contact With Others,Constant contact with others,60.42,42,07/2015,38.0038,79.1747,https://www.onetonline.org/link/details/13-1041.03
+Occupations (%),Government Property Inspectors and Investigators,Contact With Others,Constant contact with others,81.22,18,07/2016,42.9797,96.1275,https://www.onetonline.org/link/details/13-1041.04
+Occupations (%),Coroners,Contact With Others,Constant contact with others,75.0,20,08/2024,,,https://www.onetonline.org/link/details/13-1041.06
+Occupations (%),Regulatory Affairs Specialists,Contact With Others,Constant contact with others,51.85,27,08/2026,,,https://www.onetonline.org/link/details/13-1041.07
+Occupations (%),Customs Brokers,Contact With Others,Constant contact with others,75.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1041.08
+Occupations (%),Cost Estimators,Contact With Others,Constant contact with others,18.18,22,08/2023,,,https://www.onetonline.org/link/details/13-1051.00
+Occupations (%),Human Resources Specialists,Contact With Others,Constant contact with others,79.32,38,08/2019,38.3860,95.9394,https://www.onetonline.org/link/details/13-1071.00
+Occupations (%),Farm Labor Contractors,Contact With Others,Constant contact with others,89.71,14,08/2026,65.2738,97.5845,https://www.onetonline.org/link/details/13-1074.00
+Occupations (%),Labor Relations Specialists,Contact With Others,Constant contact with others,61.9,21,08/2023,,,https://www.onetonline.org/link/details/13-1075.00
+Occupations (%),Logisticians,Contact With Others,Constant contact with others,66.67,24,07/2016,,,https://www.onetonline.org/link/details/13-1081.00
+Occupations (%),Logistics Engineers,Contact With Others,Constant contact with others,47.83,23,08/2025,,,https://www.onetonline.org/link/details/13-1081.01
+Occupations (%),Logistics Analysts,Contact With Others,Constant contact with others,63.64,22,08/2020,,,https://www.onetonline.org/link/details/13-1081.02
+Occupations (%),Project Management Specialists,Contact With Others,Constant contact with others,51.52,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Occupations (%),Management Analysts,Contact With Others,Constant contact with others,40.0,20,08/2022,,,https://www.onetonline.org/link/details/13-1111.00
+Occupations (%),"Meeting, Convention, and Event Planners",Contact With Others,Constant contact with others,92.77,25,07/2016,71.4311,98.5019,https://www.onetonline.org/link/details/13-1121.00
+Occupations (%),Fundraisers,Contact With Others,Constant contact with others,66.67,21,08/2021,,,https://www.onetonline.org/link/details/13-1131.00
+Occupations (%),"Compensation, Benefits, and Job Analysis Specialists",Contact With Others,Constant contact with others,47.62,21,08/2024,,,https://www.onetonline.org/link/details/13-1141.00
+Occupations (%),Training and Development Specialists,Contact With Others,Constant contact with others,65.22,23,08/2022,,,https://www.onetonline.org/link/details/13-1151.00
+Occupations (%),Market Research Analysts and Marketing Specialists,Contact With Others,Constant contact with others,20.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1161.00
+Occupations (%),Search Marketing Strategists,Contact With Others,Constant contact with others,13.04,23,08/2021,,,https://www.onetonline.org/link/details/13-1161.01
+Occupations (%),Business Continuity Planners,Contact With Others,Constant contact with others,52.17,23,08/2025,,,https://www.onetonline.org/link/details/13-1199.04
+Occupations (%),Sustainability Specialists,Contact With Others,Constant contact with others,43.48,23,08/2020,,,https://www.onetonline.org/link/details/13-1199.05
+Occupations (%),Online Merchants,Contact With Others,Constant contact with others,64.07,26,07/2014,37.8360,83.9377,https://www.onetonline.org/link/details/13-1199.06
+Occupations (%),Security Management Specialists,Contact With Others,Constant contact with others,45.0,20,08/2025,,,https://www.onetonline.org/link/details/13-1199.07
+Occupations (%),Accountants and Auditors,Contact With Others,Constant contact with others,17.24,29,08/2026,,,https://www.onetonline.org/link/details/13-2011.00
+Occupations (%),Appraisers of Personal and Business Property,Contact With Others,Constant contact with others,34.78,23,08/2025,,,https://www.onetonline.org/link/details/13-2022.00
+Occupations (%),Appraisers and Assessors of Real Estate,Contact With Others,Constant contact with others,25.0,24,08/2025,,,https://www.onetonline.org/link/details/13-2023.00
+Occupations (%),Budget Analysts,Contact With Others,Constant contact with others,58.99,17,08/2024,23.2676,87.2217,https://www.onetonline.org/link/details/13-2031.00
+Occupations (%),Credit Analysts,Contact With Others,Constant contact with others,25.0,20,08/2020,,,https://www.onetonline.org/link/details/13-2041.00
+Occupations (%),Personal Financial Advisors,Contact With Others,Constant contact with others,23.08,26,08/2024,,,https://www.onetonline.org/link/details/13-2052.00
+Occupations (%),Insurance Underwriters,Contact With Others,Constant contact with others,63.33,30,08/2018,,,https://www.onetonline.org/link/details/13-2053.00
+Occupations (%),Financial Examiners,Contact With Others,Constant contact with others,65.22,23,08/2020,,,https://www.onetonline.org/link/details/13-2061.00
+Occupations (%),Credit Counselors,Contact With Others,Constant contact with others,56.67,30,08/2026,,,https://www.onetonline.org/link/details/13-2071.00
+Occupations (%),Loan Officers,Contact With Others,Constant contact with others,83.68,22,08/2020,52.8428,95.9101,https://www.onetonline.org/link/details/13-2072.00
+Occupations (%),Tax Preparers,Contact With Others,Constant contact with others,38.1,21,08/2025,,,https://www.onetonline.org/link/details/13-2082.00
+Occupations (%),Financial Quantitative Analysts,Contact With Others,Constant contact with others,30.0,20,08/2023,,,https://www.onetonline.org/link/details/13-2099.01
+Occupations (%),"Fraud Examiners, Investigators and Analysts",Contact With Others,Constant contact with others,20.83,24,08/2026,,,https://www.onetonline.org/link/details/13-2099.04
+Occupations (%),Computer Systems Analysts,Contact With Others,Constant contact with others,72.68,24,08/2023,40.6201,91.1886,https://www.onetonline.org/link/details/15-1211.00
+Occupations (%),Health Informatics Specialists,Contact With Others,Constant contact with others,47.62,21,08/2024,,,https://www.onetonline.org/link/details/15-1211.01
+Occupations (%),Information Security Analysts,Contact With Others,Constant contact with others,46.2,25,08/2018,23.6717,70.3890,https://www.onetonline.org/link/details/15-1212.00
+Occupations (%),Computer and Information Research Scientists,Contact With Others,Constant contact with others,62.36,17,08/2019,26.0650,88.6192,https://www.onetonline.org/link/details/15-1221.00
+Occupations (%),Computer Network Support Specialists,Contact With Others,Constant contact with others,78.57,42,07/2014,54.3892,91.8502,https://www.onetonline.org/link/details/15-1231.00
+Occupations (%),Computer Network Architects,Contact With Others,Constant contact with others,50.0,20,08/2024,,,https://www.onetonline.org/link/details/15-1241.00
+Occupations (%),Telecommunications Engineering Specialists,Contact With Others,Constant contact with others,54.84,31,08/2026,,,https://www.onetonline.org/link/details/15-1241.01
+Occupations (%),Database Administrators,Contact With Others,Constant contact with others,23.16,22,08/2023,6.9977,54.6989,https://www.onetonline.org/link/details/15-1242.00
+Occupations (%),Database Architects,Contact With Others,Constant contact with others,23.81,21,08/2023,,,https://www.onetonline.org/link/details/15-1243.00
+Occupations (%),Data Warehousing Specialists,Contact With Others,Constant contact with others,8.7,23,08/2018,,,https://www.onetonline.org/link/details/15-1243.01
+Occupations (%),Network and Computer Systems Administrators,Contact With Others,Constant contact with others,50.0,30,08/2026,,,https://www.onetonline.org/link/details/15-1244.00
+Occupations (%),Computer Programmers,Contact With Others,Constant contact with others,65.54,22,08/2018,27.3259,90.5817,https://www.onetonline.org/link/details/15-1251.00
+Occupations (%),Software Developers,Contact With Others,Constant contact with others,35.18,28,08/2025,11.9149,68.5273,https://www.onetonline.org/link/details/15-1252.00
+Occupations (%),Software Quality Assurance Analysts and Testers,Contact With Others,Constant contact with others,29.41,34,08/2022,,,https://www.onetonline.org/link/details/15-1253.00
+Occupations (%),Web Developers,Contact With Others,Constant contact with others,37.5,24,07/2017,,,https://www.onetonline.org/link/details/15-1254.00
+Occupations (%),Video Game Designers,Contact With Others,Constant contact with others,40.0,20,08/2022,,,https://www.onetonline.org/link/details/15-1255.01
+Occupations (%),Web Administrators,Contact With Others,Constant contact with others,30.0,20,08/2018,,,https://www.onetonline.org/link/details/15-1299.01
+Occupations (%),Geographic Information Systems Technologists and Technicians,Contact With Others,Constant contact with others,18.37,16,08/2026,4.6896,50.7346,https://www.onetonline.org/link/details/15-1299.02
+Occupations (%),Document Management Specialists,Contact With Others,Constant contact with others,15.79,19,08/2021,,,https://www.onetonline.org/link/details/15-1299.03
+Occupations (%),Penetration Testers,Contact With Others,Constant contact with others,40.0,20,08/2026,,,https://www.onetonline.org/link/details/15-1299.04
+Occupations (%),Information Security Engineers,Contact With Others,Constant contact with others,42.11,19,08/2025,,,https://www.onetonline.org/link/details/15-1299.05
+Occupations (%),Digital Forensics Analysts,Contact With Others,Constant contact with others,33.33,27,08/2026,,,https://www.onetonline.org/link/details/15-1299.06
+Occupations (%),Blockchain Engineers,Contact With Others,Constant contact with others,25.0,16,08/2026,,,https://www.onetonline.org/link/details/15-1299.07
+Occupations (%),Computer Systems Engineers/Architects,Contact With Others,Constant contact with others,36.36,22,08/2024,,,https://www.onetonline.org/link/details/15-1299.08
+Occupations (%),Information Technology Project Managers,Contact With Others,Constant contact with others,57.14,21,08/2019,,,https://www.onetonline.org/link/details/15-1299.09
+Occupations (%),Actuaries,Contact With Others,Constant contact with others,17.65,34,08/2026,,,https://www.onetonline.org/link/details/15-2011.00
+Occupations (%),Mathematicians,Contact With Others,Constant contact with others,15.0,20,08/2025,,,https://www.onetonline.org/link/details/15-2021.00
+Occupations (%),Operations Research Analysts,Contact With Others,Constant contact with others,23.81,21,08/2024,,,https://www.onetonline.org/link/details/15-2031.00
+Occupations (%),Statisticians,Contact With Others,Constant contact with others,19.05,21,08/2024,,,https://www.onetonline.org/link/details/15-2041.00
+Occupations (%),Biostatisticians,Contact With Others,Constant contact with others,25.0,24,08/2021,,,https://www.onetonline.org/link/details/15-2041.01
+Occupations (%),Data Scientists,Contact With Others,Constant contact with others,4.0,25,08/2026,,,https://www.onetonline.org/link/details/15-2051.00
+Occupations (%),Business Intelligence Analysts,Contact With Others,Constant contact with others,13.64,22,08/2024,,,https://www.onetonline.org/link/details/15-2051.01
+Occupations (%),Clinical Data Managers,Contact With Others,Constant contact with others,50.0,20,07/2016,,,https://www.onetonline.org/link/details/15-2051.02
+Occupations (%),Bioinformatics Technicians,Contact With Others,Constant contact with others,47.83,22,07/2014,26.9996,69.4379,https://www.onetonline.org/link/details/15-2099.01
+Occupations (%),"Architects, Except Landscape and Naval",Contact With Others,Constant contact with others,60.87,23,08/2026,,,https://www.onetonline.org/link/details/17-1011.00
+Occupations (%),Landscape Architects,Contact With Others,Constant contact with others,35.0,20,08/2025,,,https://www.onetonline.org/link/details/17-1012.00
+Occupations (%),Cartographers and Photogrammetrists,Contact With Others,Constant contact with others,56.47,16,08/2018,31.3158,78.6807,https://www.onetonline.org/link/details/17-1021.00
+Occupations (%),Surveyors,Contact With Others,Constant contact with others,60.0,20,08/2023,,,https://www.onetonline.org/link/details/17-1022.00
+Occupations (%),Geodetic Surveyors,Contact With Others,Constant contact with others,25.93,27,08/2022,,,https://www.onetonline.org/link/details/17-1022.01
+Occupations (%),Aerospace Engineers,Contact With Others,Constant contact with others,41.49,13,08/2026,26.6730,58.0193,https://www.onetonline.org/link/details/17-2011.00
+Occupations (%),Agricultural Engineers,Contact With Others,Constant contact with others,30.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2021.00
+Occupations (%),Bioengineers and Biomedical Engineers,Contact With Others,Constant contact with others,17.39,23,08/2024,,,https://www.onetonline.org/link/details/17-2031.00
+Occupations (%),Chemical Engineers,Contact With Others,Constant contact with others,21.74,23,08/2025,,,https://www.onetonline.org/link/details/17-2041.00
+Occupations (%),Civil Engineers,Contact With Others,Constant contact with others,38.1,21,08/2021,,,https://www.onetonline.org/link/details/17-2051.00
+Occupations (%),Transportation Engineers,Contact With Others,Constant contact with others,40.91,22,08/2023,,,https://www.onetonline.org/link/details/17-2051.01
+Occupations (%),Water/Wastewater Engineers,Contact With Others,Constant contact with others,43.48,23,08/2020,,,https://www.onetonline.org/link/details/17-2051.02
+Occupations (%),Computer Hardware Engineers,Contact With Others,Constant contact with others,34.48,29,08/2021,,,https://www.onetonline.org/link/details/17-2061.00
+Occupations (%),Electrical Engineers,Contact With Others,Constant contact with others,47.64,19,08/2023,20.3809,76.3818,https://www.onetonline.org/link/details/17-2071.00
+Occupations (%),"Electronics Engineers, Except Computer",Contact With Others,Constant contact with others,35.89,19,08/2022,15.3095,63.4167,https://www.onetonline.org/link/details/17-2072.00
+Occupations (%),Radio Frequency Identification Device Specialists,Contact With Others,Constant contact with others,53.85,30,07/2015,35.5511,71.1657,https://www.onetonline.org/link/details/17-2072.01
+Occupations (%),Environmental Engineers,Contact With Others,Constant contact with others,33.33,21,08/2024,,,https://www.onetonline.org/link/details/17-2081.00
+Occupations (%),Fire-Prevention and Protection Engineers,Contact With Others,Constant contact with others,34.62,26,08/2025,,,https://www.onetonline.org/link/details/17-2111.02
+Occupations (%),Industrial Engineers,Contact With Others,Constant contact with others,60.59,23,08/2020,37.3925,79.8261,https://www.onetonline.org/link/details/17-2112.00
+Occupations (%),Human Factors Engineers and Ergonomists,Contact With Others,Constant contact with others,30.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2112.01
+Occupations (%),Validation Engineers,Contact With Others,Constant contact with others,40.0,20,08/2018,,,https://www.onetonline.org/link/details/17-2112.02
+Occupations (%),Manufacturing Engineers,Contact With Others,Constant contact with others,46.15,26,07/2017,,,https://www.onetonline.org/link/details/17-2112.03
+Occupations (%),Marine Engineers and Naval Architects,Contact With Others,Constant contact with others,26.32,19,08/2025,,,https://www.onetonline.org/link/details/17-2121.00
+Occupations (%),Materials Engineers,Contact With Others,Constant contact with others,20.0,25,08/2026,,,https://www.onetonline.org/link/details/17-2131.00
+Occupations (%),Mechanical Engineers,Contact With Others,Constant contact with others,73.62,28,08/2024,47.1910,89.7046,https://www.onetonline.org/link/details/17-2141.00
+Occupations (%),Fuel Cell Engineers,Contact With Others,Constant contact with others,22.73,22,08/2022,,,https://www.onetonline.org/link/details/17-2141.01
+Occupations (%),Automotive Engineers,Contact With Others,Constant contact with others,23.81,21,08/2022,,,https://www.onetonline.org/link/details/17-2141.02
+Occupations (%),"Mining and Geological Engineers, Including Mining Safety Engineers",Contact With Others,Constant contact with others,35.96,20,08/2018,19.6243,56.3535,https://www.onetonline.org/link/details/17-2151.00
+Occupations (%),Nuclear Engineers,Contact With Others,Constant contact with others,9.52,21,08/2024,,,https://www.onetonline.org/link/details/17-2161.00
+Occupations (%),Petroleum Engineers,Contact With Others,Constant contact with others,65.45,19,08/2020,40.6305,83.9810,https://www.onetonline.org/link/details/17-2171.00
+Occupations (%),"Energy Engineers, Except Wind and Solar",Contact With Others,Constant contact with others,50.0,20,08/2026,,,https://www.onetonline.org/link/details/17-2199.03
+Occupations (%),Mechatronics Engineers,Contact With Others,Constant contact with others,24.33,20,08/2022,8.2652,53.4413,https://www.onetonline.org/link/details/17-2199.05
+Occupations (%),Microsystems Engineers,Contact With Others,Constant contact with others,18.33,18,07/2016,3.4942,58.1897,https://www.onetonline.org/link/details/17-2199.06
+Occupations (%),Photonics Engineers,Contact With Others,Constant contact with others,47.83,23,08/2018,,,https://www.onetonline.org/link/details/17-2199.07
+Occupations (%),Robotics Engineers,Contact With Others,Constant contact with others,33.33,30,08/2018,,,https://www.onetonline.org/link/details/17-2199.08
+Occupations (%),Nanosystems Engineers,Contact With Others,Constant contact with others,28.57,21,08/2023,,,https://www.onetonline.org/link/details/17-2199.09
+Occupations (%),Wind Energy Engineers,Contact With Others,Constant contact with others,26.07,37,07/2012,13.2199,44.9422,https://www.onetonline.org/link/details/17-2199.10
+Occupations (%),Solar Energy Systems Engineers,Contact With Others,Constant contact with others,42.86,28,08/2023,,,https://www.onetonline.org/link/details/17-2199.11
+Occupations (%),Architectural and Civil Drafters,Contact With Others,Constant contact with others,10.36,19,08/2026,1.7209,43.2610,https://www.onetonline.org/link/details/17-3011.00
+Occupations (%),Electrical and Electronics Drafters,Contact With Others,Constant contact with others,47.5,71,08/2022,26.2616,69.6900,https://www.onetonline.org/link/details/17-3012.00
+Occupations (%),Mechanical Drafters,Contact With Others,Constant contact with others,37.12,18,08/2026,20.4067,57.6155,https://www.onetonline.org/link/details/17-3013.00
+Occupations (%),Civil Engineering Technologists and Technicians,Contact With Others,Constant contact with others,83.49,31,07/2017,46.8817,96.6653,https://www.onetonline.org/link/details/17-3022.00
+Occupations (%),Electrical and Electronic Engineering Technologists and Technicians,Contact With Others,Constant contact with others,29.72,25,08/2026,8.5623,65.6387,https://www.onetonline.org/link/details/17-3023.00
+Occupations (%),Electro-Mechanical and Mechatronics Technologists and Technicians,Contact With Others,Constant contact with others,56.11,43,08/2022,42.9641,68.4547,https://www.onetonline.org/link/details/17-3024.00
+Occupations (%),Robotics Technicians,Contact With Others,Constant contact with others,31.82,22,08/2018,,,https://www.onetonline.org/link/details/17-3024.01
+Occupations (%),Environmental Engineering Technologists and Technicians,Contact With Others,Constant contact with others,60.09,34,07/2014,41.1707,76.4118,https://www.onetonline.org/link/details/17-3025.00
+Occupations (%),Industrial Engineering Technologists and Technicians,Contact With Others,Constant contact with others,55.2,17,08/2026,26.7526,80.6113,https://www.onetonline.org/link/details/17-3026.00
+Occupations (%),Nanotechnology Engineering Technologists and Technicians,Contact With Others,Constant contact with others,40.0,20,08/2025,,,https://www.onetonline.org/link/details/17-3026.01
+Occupations (%),Mechanical Engineering Technologists and Technicians,Contact With Others,Constant contact with others,63.5,33,08/2022,44.4750,79.0681,https://www.onetonline.org/link/details/17-3027.00
+Occupations (%),Automotive Engineering Technicians,Contact With Others,Constant contact with others,40.74,27,07/2016,,,https://www.onetonline.org/link/details/17-3027.01
+Occupations (%),Calibration Technologists and Technicians,Contact With Others,Constant contact with others,41.09,15,08/2026,17.5307,69.5980,https://www.onetonline.org/link/details/17-3028.00
+Occupations (%),Non-Destructive Testing Specialists,Contact With Others,Constant contact with others,27.27,22,08/2023,,,https://www.onetonline.org/link/details/17-3029.01
+Occupations (%),Photonics Technicians,Contact With Others,Constant contact with others,28.57,21,08/2024,,,https://www.onetonline.org/link/details/17-3029.08
+Occupations (%),Surveying and Mapping Technicians,Contact With Others,Constant contact with others,28.57,37,08/2026,15.6836,46.2352,https://www.onetonline.org/link/details/17-3031.00
+Occupations (%),Animal Scientists,Contact With Others,Constant contact with others,52.17,23,08/2022,,,https://www.onetonline.org/link/details/19-1011.00
+Occupations (%),Food Scientists and Technologists,Contact With Others,Constant contact with others,40.91,22,08/2025,,,https://www.onetonline.org/link/details/19-1012.00
+Occupations (%),Soil and Plant Scientists,Contact With Others,Constant contact with others,23.81,21,08/2021,,,https://www.onetonline.org/link/details/19-1013.00
+Occupations (%),Biochemists and Biophysicists,Contact With Others,Constant contact with others,20.0,20,08/2020,,,https://www.onetonline.org/link/details/19-1021.00
+Occupations (%),Microbiologists,Contact With Others,Constant contact with others,18.18,22,08/2024,,,https://www.onetonline.org/link/details/19-1022.00
+Occupations (%),Zoologists and Wildlife Biologists,Contact With Others,Constant contact with others,20.69,29,08/2026,,,https://www.onetonline.org/link/details/19-1023.00
+Occupations (%),Molecular and Cellular Biologists,Contact With Others,Constant contact with others,26.92,26,08/2021,,,https://www.onetonline.org/link/details/19-1029.02
+Occupations (%),Geneticists,Contact With Others,Constant contact with others,20.0,25,08/2021,,,https://www.onetonline.org/link/details/19-1029.03
+Occupations (%),Biologists,Contact With Others,Constant contact with others,33.63,16,08/2025,10.0054,69.7756,https://www.onetonline.org/link/details/19-1029.04
+Occupations (%),Conservation Scientists,Contact With Others,Constant contact with others,30.43,23,08/2022,,,https://www.onetonline.org/link/details/19-1031.00
+Occupations (%),Range Managers,Contact With Others,Constant contact with others,29.17,24,08/2026,,,https://www.onetonline.org/link/details/19-1031.02
+Occupations (%),Park Naturalists,Contact With Others,Constant contact with others,57.14,28,08/2026,,,https://www.onetonline.org/link/details/19-1031.03
+Occupations (%),Foresters,Contact With Others,Constant contact with others,26.53,49,08/2026,,,https://www.onetonline.org/link/details/19-1032.00
+Occupations (%),Epidemiologists,Contact With Others,Constant contact with others,47.37,19,08/2023,,,https://www.onetonline.org/link/details/19-1041.00
+Occupations (%),"Medical Scientists, Except Epidemiologists",Contact With Others,Constant contact with others,77.66,26,08/2021,52.3207,91.6776,https://www.onetonline.org/link/details/19-1042.00
+Occupations (%),Astronomers,Contact With Others,Constant contact with others,13.04,23,08/2024,,,https://www.onetonline.org/link/details/19-2011.00
+Occupations (%),Physicists,Contact With Others,Constant contact with others,16.67,30,08/2026,,,https://www.onetonline.org/link/details/19-2012.00
+Occupations (%),Atmospheric and Space Scientists,Contact With Others,Constant contact with others,35.0,20,08/2024,,,https://www.onetonline.org/link/details/19-2021.00
+Occupations (%),Chemists,Contact With Others,Constant contact with others,42.29,19,08/2023,16.9300,72.4946,https://www.onetonline.org/link/details/19-2031.00
+Occupations (%),Materials Scientists,Contact With Others,Constant contact with others,23.81,21,08/2024,,,https://www.onetonline.org/link/details/19-2032.00
+Occupations (%),"Environmental Scientists and Specialists, Including Health",Contact With Others,Constant contact with others,33.83,30,08/2023,12.1505,65.4050,https://www.onetonline.org/link/details/19-2041.00
+Occupations (%),Climate Change Policy Analysts,Contact With Others,Constant contact with others,34.78,23,08/2021,,,https://www.onetonline.org/link/details/19-2041.01
+Occupations (%),Environmental Restoration Planners,Contact With Others,Constant contact with others,27.27,22,08/2021,,,https://www.onetonline.org/link/details/19-2041.02
+Occupations (%),Industrial Ecologists,Contact With Others,Constant contact with others,21.74,23,08/2021,,,https://www.onetonline.org/link/details/19-2041.03
+Occupations (%),"Geoscientists, Except Hydrologists and Geographers",Contact With Others,Constant contact with others,14.81,27,08/2026,,,https://www.onetonline.org/link/details/19-2042.00
+Occupations (%),Hydrologists,Contact With Others,Constant contact with others,13.64,22,08/2026,,,https://www.onetonline.org/link/details/19-2043.00
+Occupations (%),Remote Sensing Scientists and Technologists,Contact With Others,Constant contact with others,12.0,25,08/2023,,,https://www.onetonline.org/link/details/19-2099.01
+Occupations (%),Economists,Contact With Others,Constant contact with others,16.67,24,08/2024,,,https://www.onetonline.org/link/details/19-3011.00
+Occupations (%),Environmental Economists,Contact With Others,Constant contact with others,0.0,27,08/2020,,,https://www.onetonline.org/link/details/19-3011.01
+Occupations (%),Survey Researchers,Contact With Others,Constant contact with others,26.92,26,08/2025,,,https://www.onetonline.org/link/details/19-3022.00
+Occupations (%),Industrial-Organizational Psychologists,Contact With Others,Constant contact with others,38.46,26,08/2023,,,https://www.onetonline.org/link/details/19-3032.00
+Occupations (%),Clinical and Counseling Psychologists,Contact With Others,Constant contact with others,56.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3033.00
+Occupations (%),School Psychologists,Contact With Others,Constant contact with others,44.0,25,08/2026,,,https://www.onetonline.org/link/details/19-3034.00
+Occupations (%),Neuropsychologists,Contact With Others,Constant contact with others,20.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3039.02
+Occupations (%),Clinical Neuropsychologists,Contact With Others,Constant contact with others,41.67,24,08/2024,,,https://www.onetonline.org/link/details/19-3039.03
+Occupations (%),Sociologists,Contact With Others,Constant contact with others,15.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3041.00
+Occupations (%),Urban and Regional Planners,Contact With Others,Constant contact with others,28.0,25,08/2021,,,https://www.onetonline.org/link/details/19-3051.00
+Occupations (%),Anthropologists and Archeologists,Contact With Others,Constant contact with others,25.0,20,08/2024,,,https://www.onetonline.org/link/details/19-3091.00
+Occupations (%),Geographers,Contact With Others,Constant contact with others,10.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3092.00
+Occupations (%),Historians,Contact With Others,Constant contact with others,38.54,21,08/2025,12.4519,73.4342,https://www.onetonline.org/link/details/19-3093.00
+Occupations (%),Political Scientists,Contact With Others,Constant contact with others,23.08,26,08/2022,,,https://www.onetonline.org/link/details/19-3094.00
+Occupations (%),Transportation Planners,Contact With Others,Constant contact with others,30.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3099.01
+Occupations (%),Agricultural Technicians,Contact With Others,Constant contact with others,35.93,19,08/2024,15.9200,62.4239,https://www.onetonline.org/link/details/19-4012.00
+Occupations (%),Precision Agriculture Technicians,Contact With Others,Constant contact with others,65.22,23,08/2023,,,https://www.onetonline.org/link/details/19-4012.01
+Occupations (%),Food Science Technicians,Contact With Others,Constant contact with others,74.25,17,08/2023,31.3887,94.7834,https://www.onetonline.org/link/details/19-4013.00
+Occupations (%),Biological Technicians,Contact With Others,Constant contact with others,93.93,16,08/2026,69.7980,99.0442,https://www.onetonline.org/link/details/19-4021.00
+Occupations (%),Chemical Technicians,Contact With Others,Constant contact with others,41.52,17,08/2021,18.8369,68.4672,https://www.onetonline.org/link/details/19-4031.00
+Occupations (%),"Environmental Science and Protection Technicians, Including Health",Contact With Others,Constant contact with others,36.36,22,08/2023,,,https://www.onetonline.org/link/details/19-4042.00
+Occupations (%),Nuclear Monitoring Technicians,Contact With Others,Constant contact with others,54.29,37,07/2014,33.2291,73.9216,https://www.onetonline.org/link/details/19-4051.02
+Occupations (%),Social Science Research Assistants,Contact With Others,Constant contact with others,29.08,28,08/2019,8.0941,65.6233,https://www.onetonline.org/link/details/19-4061.00
+Occupations (%),Forest and Conservation Technicians,Contact With Others,Constant contact with others,45.02,31,08/2018,24.5490,67.3287,https://www.onetonline.org/link/details/19-4071.00
+Occupations (%),Quality Control Analysts,Contact With Others,Constant contact with others,61.34,17,08/2020,33.8639,83.0925,https://www.onetonline.org/link/details/19-4099.01
+Occupations (%),Occupational Health and Safety Specialists,Contact With Others,Constant contact with others,39.13,23,08/2024,,,https://www.onetonline.org/link/details/19-5011.00
+Occupations (%),Occupational Health and Safety Technicians,Contact With Others,Constant contact with others,47.62,21,08/2024,,,https://www.onetonline.org/link/details/19-5012.00
+Occupations (%),Substance Abuse and Behavioral Disorder Counselors,Contact With Others,Constant contact with others,58.33,24,08/2026,,,https://www.onetonline.org/link/details/21-1011.00
+Occupations (%),"Educational, Guidance, and Career Counselors and Advisors",Contact With Others,Constant contact with others,87.1,30,08/2024,58.0078,97.0587,https://www.onetonline.org/link/details/21-1012.00
+Occupations (%),Marriage and Family Therapists,Contact With Others,Constant contact with others,60.0,30,08/2026,,,https://www.onetonline.org/link/details/21-1013.00
+Occupations (%),Mental Health Counselors,Contact With Others,Constant contact with others,85.71,28,08/2025,,,https://www.onetonline.org/link/details/21-1014.00
+Occupations (%),Rehabilitation Counselors,Contact With Others,Constant contact with others,52.94,34,08/2026,,,https://www.onetonline.org/link/details/21-1015.00
+Occupations (%),"Child, Family, and School Social Workers",Contact With Others,Constant contact with others,95.17,21,08/2018,67.1832,99.4750,https://www.onetonline.org/link/details/21-1021.00
+Occupations (%),Healthcare Social Workers,Contact With Others,Constant contact with others,85.19,27,08/2021,,,https://www.onetonline.org/link/details/21-1022.00
+Occupations (%),Mental Health and Substance Abuse Social Workers,Contact With Others,Constant contact with others,83.98,23,08/2021,62.9431,94.1781,https://www.onetonline.org/link/details/21-1023.00
+Occupations (%),Health Education Specialists,Contact With Others,Constant contact with others,76.21,21,08/2019,46.6535,92.1436,https://www.onetonline.org/link/details/21-1091.00
+Occupations (%),Probation Officers and Correctional Treatment Specialists,Contact With Others,Constant contact with others,95.89,35,08/2020,85.5599,98.9232,https://www.onetonline.org/link/details/21-1092.00
+Occupations (%),Social and Human Service Assistants,Contact With Others,Constant contact with others,87.64,26,08/2020,59.5952,97.1496,https://www.onetonline.org/link/details/21-1093.00
+Occupations (%),Community Health Workers,Contact With Others,Constant contact with others,98.19,16,08/2026,94.9626,99.3610,https://www.onetonline.org/link/details/21-1094.00
+Occupations (%),Clergy,Contact With Others,Constant contact with others,66.68,23,08/2023,35.6398,87.8481,https://www.onetonline.org/link/details/21-2011.00
+Occupations (%),"Directors, Religious Activities and Education",Contact With Others,Constant contact with others,15.7,18,08/2023,3.9033,46.0728,https://www.onetonline.org/link/details/21-2021.00
+Occupations (%),Lawyers,Contact With Others,Constant contact with others,78.44,26,08/2024,54.3746,91.7380,https://www.onetonline.org/link/details/23-1011.00
+Occupations (%),Judicial Law Clerks,Contact With Others,Constant contact with others,47.18,17,08/2021,21.2552,74.7134,https://www.onetonline.org/link/details/23-1012.00
+Occupations (%),"Administrative Law Judges, Adjudicators, and Hearing Officers",Contact With Others,Constant contact with others,34.29,35,08/2026,,,https://www.onetonline.org/link/details/23-1021.00
+Occupations (%),"Arbitrators, Mediators, and Conciliators",Contact With Others,Constant contact with others,25.0,20,08/2024,,,https://www.onetonline.org/link/details/23-1022.00
+Occupations (%),"Judges, Magistrate Judges, and Magistrates",Contact With Others,Constant contact with others,78.39,20,08/2020,42.1896,94.7481,https://www.onetonline.org/link/details/23-1023.00
+Occupations (%),"Title Examiners, Abstractors, and Searchers",Contact With Others,Constant contact with others,52.06,23,08/2026,26.2632,76.7972,https://www.onetonline.org/link/details/23-2093.00
+Occupations (%),"Business Teachers, Postsecondary",Contact With Others,Constant contact with others,29.99,36,08/2019,10.9281,59.9241,https://www.onetonline.org/link/details/25-1011.00
+Occupations (%),"Computer Science Teachers, Postsecondary",Contact With Others,Constant contact with others,76.22,32,08/2019,47.5872,91.8797,https://www.onetonline.org/link/details/25-1021.00
+Occupations (%),"Mathematical Science Teachers, Postsecondary",Contact With Others,Constant contact with others,45.88,41,08/2019,24.6084,68.7725,https://www.onetonline.org/link/details/25-1022.00
+Occupations (%),"Architecture Teachers, Postsecondary",Contact With Others,Constant contact with others,44.41,27,08/2019,25.9790,64.5266,https://www.onetonline.org/link/details/25-1031.00
+Occupations (%),"Engineering Teachers, Postsecondary",Contact With Others,Constant contact with others,53.6,21,08/2019,32.6937,73.3109,https://www.onetonline.org/link/details/25-1032.00
+Occupations (%),"Biological Science Teachers, Postsecondary",Contact With Others,Constant contact with others,67.2,43,08/2019,40.7170,85.9413,https://www.onetonline.org/link/details/25-1042.00
+Occupations (%),"Forestry and Conservation Science Teachers, Postsecondary",Contact With Others,Constant contact with others,61.27,19,08/2020,24.1907,88.6922,https://www.onetonline.org/link/details/25-1043.00
+Occupations (%),"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",Contact With Others,Constant contact with others,57.71,36,08/2019,32.0299,79.8031,https://www.onetonline.org/link/details/25-1051.00
+Occupations (%),"Chemistry Teachers, Postsecondary",Contact With Others,Constant contact with others,52.22,33,08/2019,28.7127,74.7843,https://www.onetonline.org/link/details/25-1052.00
+Occupations (%),"Environmental Science Teachers, Postsecondary",Contact With Others,Constant contact with others,43.66,52,08/2019,24.1421,65.3533,https://www.onetonline.org/link/details/25-1053.00
+Occupations (%),"Physics Teachers, Postsecondary",Contact With Others,Constant contact with others,57.88,42,08/2019,36.6300,76.5587,https://www.onetonline.org/link/details/25-1054.00
+Occupations (%),"Anthropology and Archeology Teachers, Postsecondary",Contact With Others,Constant contact with others,27.27,22,08/2025,,,https://www.onetonline.org/link/details/25-1061.00
+Occupations (%),"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",Contact With Others,Constant contact with others,64.26,41,08/2019,37.3836,84.4161,https://www.onetonline.org/link/details/25-1062.00
+Occupations (%),"Economics Teachers, Postsecondary",Contact With Others,Constant contact with others,45.04,25,08/2019,16.5181,77.2426,https://www.onetonline.org/link/details/25-1063.00
+Occupations (%),"Geography Teachers, Postsecondary",Contact With Others,Constant contact with others,40.54,38,08/2019,22.7919,61.1584,https://www.onetonline.org/link/details/25-1064.00
+Occupations (%),"Political Science Teachers, Postsecondary",Contact With Others,Constant contact with others,33.21,36,08/2019,11.6301,65.2679,https://www.onetonline.org/link/details/25-1065.00
+Occupations (%),"Psychology Teachers, Postsecondary",Contact With Others,Constant contact with others,49.13,30,08/2019,25.0658,73.5970,https://www.onetonline.org/link/details/25-1066.00
+Occupations (%),"Sociology Teachers, Postsecondary",Contact With Others,Constant contact with others,59.79,34,08/2019,37.8090,78.4306,https://www.onetonline.org/link/details/25-1067.00
+Occupations (%),"Health Specialties Teachers, Postsecondary",Contact With Others,Constant contact with others,75.92,19,08/2019,35.6246,94.7280,https://www.onetonline.org/link/details/25-1071.00
+Occupations (%),"Nursing Instructors and Teachers, Postsecondary",Contact With Others,Constant contact with others,67.69,35,08/2019,36.6653,88.3465,https://www.onetonline.org/link/details/25-1072.00
+Occupations (%),"Education Teachers, Postsecondary",Contact With Others,Constant contact with others,53.21,19,08/2019,25.2996,79.2515,https://www.onetonline.org/link/details/25-1081.00
+Occupations (%),"Criminal Justice and Law Enforcement Teachers, Postsecondary",Contact With Others,Constant contact with others,55.49,22,08/2019,27.2948,80.5445,https://www.onetonline.org/link/details/25-1111.00
+Occupations (%),"Law Teachers, Postsecondary",Contact With Others,Constant contact with others,14.29,28,08/2026,,,https://www.onetonline.org/link/details/25-1112.00
+Occupations (%),"Social Work Teachers, Postsecondary",Contact With Others,Constant contact with others,46.73,17,08/2021,24.1538,70.7294,https://www.onetonline.org/link/details/25-1113.00
+Occupations (%),"Art, Drama, and Music Teachers, Postsecondary",Contact With Others,Constant contact with others,83.18,56,08/2019,69.9820,91.3010,https://www.onetonline.org/link/details/25-1121.00
+Occupations (%),"Communications Teachers, Postsecondary",Contact With Others,Constant contact with others,58.33,24,08/2026,,,https://www.onetonline.org/link/details/25-1122.00
+Occupations (%),"English Language and Literature Teachers, Postsecondary",Contact With Others,Constant contact with others,60.63,35,08/2019,32.1272,83.3573,https://www.onetonline.org/link/details/25-1123.00
+Occupations (%),"Foreign Language and Literature Teachers, Postsecondary",Contact With Others,Constant contact with others,41.69,25,08/2019,16.2603,72.4692,https://www.onetonline.org/link/details/25-1124.00
+Occupations (%),"History Teachers, Postsecondary",Contact With Others,Constant contact with others,42.62,22,08/2019,15.5483,74.9839,https://www.onetonline.org/link/details/25-1125.00
+Occupations (%),"Philosophy and Religion Teachers, Postsecondary",Contact With Others,Constant contact with others,39.34,33,08/2019,17.4823,66.5021,https://www.onetonline.org/link/details/25-1126.00
+Occupations (%),"Family and Consumer Sciences Teachers, Postsecondary",Contact With Others,Constant contact with others,74.91,29,08/2019,46.9768,90.9587,https://www.onetonline.org/link/details/25-1192.00
+Occupations (%),"Recreation and Fitness Studies Teachers, Postsecondary",Contact With Others,Constant contact with others,79.2,35,08/2019,50.9247,93.3224,https://www.onetonline.org/link/details/25-1193.00
+Occupations (%),"Career/Technical Education Teachers, Postsecondary",Contact With Others,Constant contact with others,67.88,43,08/2019,54.2624,79.0174,https://www.onetonline.org/link/details/25-1194.00
+Occupations (%),"Preschool Teachers, Except Special Education",Contact With Others,Constant contact with others,89.11,31,08/2019,71.0269,96.4676,https://www.onetonline.org/link/details/25-2011.00
+Occupations (%),"Kindergarten Teachers, Except Special Education",Contact With Others,Constant contact with others,82.64,39,08/2018,64.9141,92.4499,https://www.onetonline.org/link/details/25-2012.00
+Occupations (%),"Elementary School Teachers, Except Special Education",Contact With Others,Constant contact with others,88.8,21,08/2024,44.5082,98.7396,https://www.onetonline.org/link/details/25-2021.00
+Occupations (%),"Middle School Teachers, Except Special and Career/Technical Education",Contact With Others,Constant contact with others,77.38,23,08/2024,54.1101,90.8480,https://www.onetonline.org/link/details/25-2022.00
+Occupations (%),"Career/Technical Education Teachers, Middle School",Contact With Others,Constant contact with others,58.16,26,08/2026,30.9022,81.2047,https://www.onetonline.org/link/details/25-2023.00
+Occupations (%),"Secondary School Teachers, Except Special and Career/Technical Education",Contact With Others,Constant contact with others,79.11,35,08/2025,61.3740,90.0290,https://www.onetonline.org/link/details/25-2031.00
+Occupations (%),"Career/Technical Education Teachers, Secondary School",Contact With Others,Constant contact with others,82.24,38,08/2025,61.4958,93.0695,https://www.onetonline.org/link/details/25-2032.00
+Occupations (%),"Special Education Teachers, Preschool",Contact With Others,Constant contact with others,62.57,25,08/2026,32.5833,85.2591,https://www.onetonline.org/link/details/25-2051.00
+Occupations (%),"Special Education Teachers, Kindergarten",Contact With Others,Constant contact with others,98.94,26,08/2026,95.8721,99.7333,https://www.onetonline.org/link/details/25-2055.00
+Occupations (%),"Special Education Teachers, Elementary School",Contact With Others,Constant contact with others,81.3,26,08/2025,54.6735,93.9984,https://www.onetonline.org/link/details/25-2056.00
+Occupations (%),"Special Education Teachers, Middle School",Contact With Others,Constant contact with others,58.02,28,08/2026,31.5862,80.5404,https://www.onetonline.org/link/details/25-2057.00
+Occupations (%),"Special Education Teachers, Secondary School",Contact With Others,Constant contact with others,99.14,33,08/2025,97.0102,99.7566,https://www.onetonline.org/link/details/25-2058.00
+Occupations (%),Adapted Physical Education Specialists,Contact With Others,Constant contact with others,59.09,22,08/2026,,,https://www.onetonline.org/link/details/25-2059.01
+Occupations (%),"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",Contact With Others,Constant contact with others,58.82,22,08/2018,26.1101,85.2364,https://www.onetonline.org/link/details/25-3011.00
+Occupations (%),Self-Enrichment Teachers,Contact With Others,Constant contact with others,76.59,32,08/2019,60.0968,87.6615,https://www.onetonline.org/link/details/25-3021.00
+Occupations (%),"Substitute Teachers, Short-Term",Contact With Others,Constant contact with others,72.48,34,08/2025,49.4953,87.6231,https://www.onetonline.org/link/details/25-3031.00
+Occupations (%),Tutors,Contact With Others,Constant contact with others,77.27,22,08/2022,,,https://www.onetonline.org/link/details/25-3041.00
+Occupations (%),Archivists,Contact With Others,Constant contact with others,38.71,31,08/2024,,,https://www.onetonline.org/link/details/25-4011.00
+Occupations (%),Curators,Contact With Others,Constant contact with others,50.28,35,08/2018,29.5660,70.9004,https://www.onetonline.org/link/details/25-4012.00
+Occupations (%),Museum Technicians and Conservators,Contact With Others,Constant contact with others,7.69,26,08/2026,,,https://www.onetonline.org/link/details/25-4013.00
+Occupations (%),Librarians and Media Collections Specialists,Contact With Others,Constant contact with others,22.22,27,08/2026,,,https://www.onetonline.org/link/details/25-4022.00
+Occupations (%),Library Technicians,Contact With Others,Constant contact with others,42.54,36,07/2017,26.0136,60.9109,https://www.onetonline.org/link/details/25-4031.00
+Occupations (%),Farm and Home Management Educators,Contact With Others,Constant contact with others,48.15,27,08/2022,,,https://www.onetonline.org/link/details/25-9021.00
+Occupations (%),Instructional Coordinators,Contact With Others,Constant contact with others,82.92,23,08/2018,45.0854,96.6322,https://www.onetonline.org/link/details/25-9031.00
+Occupations (%),"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Contact With Others,Constant contact with others,91.79,22,08/2024,65.8127,98.4827,https://www.onetonline.org/link/details/25-9042.00
+Occupations (%),"Teaching Assistants, Special Education",Contact With Others,Constant contact with others,92.51,29,08/2025,68.2999,98.6068,https://www.onetonline.org/link/details/25-9043.00
+Occupations (%),"Teaching Assistants, Postsecondary",Contact With Others,Constant contact with others,64.9,32,07/2016,45.5843,80.3264,https://www.onetonline.org/link/details/25-9044.00
+Occupations (%),Art Directors,Contact With Others,Constant contact with others,70.58,16,08/2023,28.3010,93.5825,https://www.onetonline.org/link/details/27-1011.00
+Occupations (%),Craft Artists,Contact With Others,Constant contact with others,0.0,23,08/2025,,,https://www.onetonline.org/link/details/27-1012.00
+Occupations (%),"Fine Artists, Including Painters, Sculptors, and Illustrators",Contact With Others,Constant contact with others,28.69,17,07/2017,9.0774,61.8434,https://www.onetonline.org/link/details/27-1013.00
+Occupations (%),Special Effects Artists and Animators,Contact With Others,Constant contact with others,58.14,19,08/2019,27.8195,83.3446,https://www.onetonline.org/link/details/27-1014.00
+Occupations (%),Commercial and Industrial Designers,Contact With Others,Constant contact with others,59.79,17,08/2019,27.4490,85.3905,https://www.onetonline.org/link/details/27-1021.00
+Occupations (%),Fashion Designers,Contact With Others,Constant contact with others,42.53,21,08/2024,21.9410,66.0833,https://www.onetonline.org/link/details/27-1022.00
+Occupations (%),Floral Designers,Contact With Others,Constant contact with others,54.55,22,08/2026,,,https://www.onetonline.org/link/details/27-1023.00
+Occupations (%),Graphic Designers,Contact With Others,Constant contact with others,40.0,20,08/2023,,,https://www.onetonline.org/link/details/27-1024.00
+Occupations (%),Interior Designers,Contact With Others,Constant contact with others,72.0,25,08/2024,,,https://www.onetonline.org/link/details/27-1025.00
+Occupations (%),Merchandise Displayers and Window Trimmers,Contact With Others,Constant contact with others,62.99,21,07/2015,45.7107,77.4774,https://www.onetonline.org/link/details/27-1026.00
+Occupations (%),Set and Exhibit Designers,Contact With Others,Constant contact with others,28.57,21,08/2021,,,https://www.onetonline.org/link/details/27-1027.00
+Occupations (%),Actors,Contact With Others,Constant contact with others,51.43,35,08/2026,,,https://www.onetonline.org/link/details/27-2011.00
+Occupations (%),Producers and Directors,Contact With Others,Constant contact with others,86.88,37,08/2022,63.3226,96.2116,https://www.onetonline.org/link/details/27-2012.00
+Occupations (%),Media Programming Directors,Contact With Others,Constant contact with others,66.54,19,08/2023,35.9034,87.5930,https://www.onetonline.org/link/details/27-2012.03
+Occupations (%),Talent Directors,Contact With Others,Constant contact with others,80.52,20,08/2019,44.6893,95.4868,https://www.onetonline.org/link/details/27-2012.04
+Occupations (%),Media Technical Directors/Managers,Contact With Others,Constant contact with others,93.62,17,08/2019,61.5724,99.2602,https://www.onetonline.org/link/details/27-2012.05
+Occupations (%),Athletes and Sports Competitors,Contact With Others,Constant contact with others,59.96,23,07/2016,26.2440,86.3024,https://www.onetonline.org/link/details/27-2021.00
+Occupations (%),Coaches and Scouts,Contact With Others,Constant contact with others,80.34,39,08/2019,45.6630,95.2060,https://www.onetonline.org/link/details/27-2022.00
+Occupations (%),"Umpires, Referees, and Other Sports Officials",Contact With Others,Constant contact with others,42.86,21,08/2021,,,https://www.onetonline.org/link/details/27-2023.00
+Occupations (%),Dancers,Contact With Others,Constant contact with others,85.41,17,08/2019,53.5398,96.7459,https://www.onetonline.org/link/details/27-2031.00
+Occupations (%),Choreographers,Contact With Others,Constant contact with others,76.19,21,08/2024,,,https://www.onetonline.org/link/details/27-2032.00
+Occupations (%),Music Directors and Composers,Contact With Others,Constant contact with others,48.27,45,08/2022,26.5643,70.6503,https://www.onetonline.org/link/details/27-2041.00
+Occupations (%),Musicians and Singers,Contact With Others,Constant contact with others,55.39,49,08/2022,37.6049,71.8916,https://www.onetonline.org/link/details/27-2042.00
+Occupations (%),"Disc Jockeys, Except Radio",Contact With Others,Constant contact with others,40.0,25,08/2026,,,https://www.onetonline.org/link/details/27-2091.00
+Occupations (%),Broadcast Announcers and Radio Disc Jockeys,Contact With Others,Constant contact with others,66.06,17,08/2025,35.0297,87.5381,https://www.onetonline.org/link/details/27-3011.00
+Occupations (%),"News Analysts, Reporters, and Journalists",Contact With Others,Constant contact with others,67.98,20,08/2026,39.0813,87.5434,https://www.onetonline.org/link/details/27-3023.00
+Occupations (%),Public Relations Specialists,Contact With Others,Constant contact with others,52.38,21,08/2022,,,https://www.onetonline.org/link/details/27-3031.00
+Occupations (%),Editors,Contact With Others,Constant contact with others,67.79,19,08/2026,44.7719,84.5353,https://www.onetonline.org/link/details/27-3041.00
+Occupations (%),Writers and Authors,Contact With Others,Constant contact with others,26.32,19,08/2026,,,https://www.onetonline.org/link/details/27-3043.00
+Occupations (%),"Poets, Lyricists and Creative Writers",Contact With Others,Constant contact with others,4.55,22,08/2024,,,https://www.onetonline.org/link/details/27-3043.05
+Occupations (%),Interpreters and Translators,Contact With Others,Constant contact with others,71.3,20,08/2021,40.0703,90.2272,https://www.onetonline.org/link/details/27-3091.00
+Occupations (%),Court Reporters and Simultaneous Captioners,Contact With Others,Constant contact with others,34.78,23,08/2026,,,https://www.onetonline.org/link/details/27-3092.00
+Occupations (%),Audio and Video Technicians,Contact With Others,Constant contact with others,55.26,22,08/2018,23.0811,83.5629,https://www.onetonline.org/link/details/27-4011.00
+Occupations (%),Broadcast Technicians,Contact With Others,Constant contact with others,68.42,12,08/2026,29.5256,91.8088,https://www.onetonline.org/link/details/27-4012.00
+Occupations (%),Sound Engineering Technicians,Contact With Others,Constant contact with others,32.0,25,08/2025,,,https://www.onetonline.org/link/details/27-4014.00
+Occupations (%),Photographers,Contact With Others,Constant contact with others,50.0,22,08/2021,,,https://www.onetonline.org/link/details/27-4021.00
+Occupations (%),"Camera Operators, Television, Video, and Film",Contact With Others,Constant contact with others,86.35,19,08/2019,60.8602,96.2610,https://www.onetonline.org/link/details/27-4031.00
+Occupations (%),Film and Video Editors,Contact With Others,Constant contact with others,57.73,20,08/2020,25.5988,84.4313,https://www.onetonline.org/link/details/27-4032.00
+Occupations (%),Chiropractors,Contact With Others,Constant contact with others,73.56,18,08/2026,29.2579,94.9291,https://www.onetonline.org/link/details/29-1011.00
+Occupations (%),"Dentists, General",Contact With Others,Constant contact with others,98.88,20,08/2026,91.3596,99.8639,https://www.onetonline.org/link/details/29-1021.00
+Occupations (%),Oral and Maxillofacial Surgeons,Contact With Others,Constant contact with others,81.48,27,08/2026,,,https://www.onetonline.org/link/details/29-1022.00
+Occupations (%),Orthodontists,Contact With Others,Constant contact with others,98.03,21,08/2023,85.2122,99.7684,https://www.onetonline.org/link/details/29-1023.00
+Occupations (%),Prosthodontists,Contact With Others,Constant contact with others,94.72,15,08/2024,64.9280,99.4269,https://www.onetonline.org/link/details/29-1024.00
+Occupations (%),Dietitians and Nutritionists,Contact With Others,Constant contact with others,65.52,29,08/2021,,,https://www.onetonline.org/link/details/29-1031.00
+Occupations (%),Optometrists,Contact With Others,Constant contact with others,85.71,21,08/2021,,,https://www.onetonline.org/link/details/29-1041.00
+Occupations (%),Pharmacists,Contact With Others,Constant contact with others,71.43,28,08/2026,,,https://www.onetonline.org/link/details/29-1051.00
+Occupations (%),Physician Assistants,Contact With Others,Constant contact with others,91.89,37,08/2021,,,https://www.onetonline.org/link/details/29-1071.00
+Occupations (%),Anesthesiologist Assistants,Contact With Others,Constant contact with others,96.3,27,08/2026,,,https://www.onetonline.org/link/details/29-1071.01
+Occupations (%),Podiatrists,Contact With Others,Constant contact with others,85.0,28,08/2022,49.9737,96.9840,https://www.onetonline.org/link/details/29-1081.00
+Occupations (%),Occupational Therapists,Contact With Others,Constant contact with others,81.82,22,08/2021,,,https://www.onetonline.org/link/details/29-1122.00
+Occupations (%),"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",Contact With Others,Constant contact with others,52.17,23,08/2021,,,https://www.onetonline.org/link/details/29-1122.01
+Occupations (%),Physical Therapists,Contact With Others,Constant contact with others,93.92,25,08/2020,67.8538,99.1234,https://www.onetonline.org/link/details/29-1123.00
+Occupations (%),Radiation Therapists,Contact With Others,Constant contact with others,98.21,36,07/2013,92.4271,99.5952,https://www.onetonline.org/link/details/29-1124.00
+Occupations (%),Recreational Therapists,Contact With Others,Constant contact with others,84.21,38,08/2022,,,https://www.onetonline.org/link/details/29-1125.00
+Occupations (%),Respiratory Therapists,Contact With Others,Constant contact with others,56.75,15,08/2026,26.9622,82.3493,https://www.onetonline.org/link/details/29-1126.00
+Occupations (%),Speech-Language Pathologists,Contact With Others,Constant contact with others,99.48,20,08/2022,98.2108,99.8475,https://www.onetonline.org/link/details/29-1127.00
+Occupations (%),Exercise Physiologists,Contact With Others,Constant contact with others,76.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1128.00
+Occupations (%),Art Therapists,Contact With Others,Constant contact with others,65.71,35,08/2026,,,https://www.onetonline.org/link/details/29-1129.01
+Occupations (%),Music Therapists,Contact With Others,Constant contact with others,73.08,26,08/2021,,,https://www.onetonline.org/link/details/29-1129.02
+Occupations (%),Veterinarians,Contact With Others,Constant contact with others,85.83,24,08/2020,60.8881,95.9297,https://www.onetonline.org/link/details/29-1131.00
+Occupations (%),Registered Nurses,Contact With Others,Constant contact with others,91.18,34,08/2021,73.4881,97.4700,https://www.onetonline.org/link/details/29-1141.00
+Occupations (%),Acute Care Nurses,Contact With Others,Constant contact with others,80.95,21,08/2025,,,https://www.onetonline.org/link/details/29-1141.01
+Occupations (%),Advanced Practice Psychiatric Nurses,Contact With Others,Constant contact with others,59.09,22,08/2023,,,https://www.onetonline.org/link/details/29-1141.02
+Occupations (%),Critical Care Nurses,Contact With Others,Constant contact with others,77.78,27,08/2021,,,https://www.onetonline.org/link/details/29-1141.03
+Occupations (%),Clinical Nurse Specialists,Contact With Others,Constant contact with others,47.62,21,08/2025,,,https://www.onetonline.org/link/details/29-1141.04
+Occupations (%),Nurse Anesthetists,Contact With Others,Constant contact with others,85.19,27,08/2021,,,https://www.onetonline.org/link/details/29-1151.00
+Occupations (%),Nurse Midwives,Contact With Others,Constant contact with others,90.91,33,08/2021,,,https://www.onetonline.org/link/details/29-1161.00
+Occupations (%),Nurse Practitioners,Contact With Others,Constant contact with others,73.91,23,08/2021,,,https://www.onetonline.org/link/details/29-1171.00
+Occupations (%),Audiologists,Contact With Others,Constant contact with others,77.27,22,08/2021,,,https://www.onetonline.org/link/details/29-1181.00
+Occupations (%),Anesthesiologists,Contact With Others,Constant contact with others,97.59,20,08/2026,79.9631,99.7578,https://www.onetonline.org/link/details/29-1211.00
+Occupations (%),Dermatologists,Contact With Others,Constant contact with others,88.12,25,08/2021,55.2500,97.8042,https://www.onetonline.org/link/details/29-1213.00
+Occupations (%),Emergency Medicine Physicians,Contact With Others,Constant contact with others,96.67,30,08/2025,,,https://www.onetonline.org/link/details/29-1214.00
+Occupations (%),Family Medicine Physicians,Contact With Others,Constant contact with others,99.78,21,08/2020,97.7733,99.9781,https://www.onetonline.org/link/details/29-1215.00
+Occupations (%),General Internal Medicine Physicians,Contact With Others,Constant contact with others,85.97,22,08/2021,44.9246,97.8736,https://www.onetonline.org/link/details/29-1216.00
+Occupations (%),Neurologists,Contact With Others,Constant contact with others,91.15,21,07/2012,66.9199,98.1288,https://www.onetonline.org/link/details/29-1217.00
+Occupations (%),Obstetricians and Gynecologists,Contact With Others,Constant contact with others,97.94,18,08/2023,83.9275,99.7696,https://www.onetonline.org/link/details/29-1218.00
+Occupations (%),"Pediatricians, General",Contact With Others,Constant contact with others,95.37,21,08/2020,84.1603,98.7626,https://www.onetonline.org/link/details/29-1221.00
+Occupations (%),"Physicians, Pathologists",Contact With Others,Constant contact with others,46.76,24,08/2020,30.0392,64.2401,https://www.onetonline.org/link/details/29-1222.00
+Occupations (%),Psychiatrists,Contact With Others,Constant contact with others,72.84,17,08/2026,41.0267,91.1791,https://www.onetonline.org/link/details/29-1223.00
+Occupations (%),Radiologists,Contact With Others,Constant contact with others,45.45,22,08/2023,18.2879,75.6246,https://www.onetonline.org/link/details/29-1224.00
+Occupations (%),Allergists and Immunologists,Contact With Others,Constant contact with others,93.64,27,08/2022,73.5226,98.7349,https://www.onetonline.org/link/details/29-1229.01
+Occupations (%),Hospitalists,Contact With Others,Constant contact with others,88.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1229.02
+Occupations (%),Urologists,Contact With Others,Constant contact with others,100.0,15,08/2023,,,https://www.onetonline.org/link/details/29-1229.03
+Occupations (%),Physical Medicine and Rehabilitation Physicians,Contact With Others,Constant contact with others,60.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1229.04
+Occupations (%),Preventive Medicine Physicians,Contact With Others,Constant contact with others,57.89,19,08/2023,,,https://www.onetonline.org/link/details/29-1229.05
+Occupations (%),Sports Medicine Physicians,Contact With Others,Constant contact with others,75.0,32,08/2026,,,https://www.onetonline.org/link/details/29-1229.06
+Occupations (%),"Ophthalmologists, Except Pediatric",Contact With Others,Constant contact with others,98.81,15,08/2022,88.3583,99.8893,https://www.onetonline.org/link/details/29-1241.00
+Occupations (%),Acupuncturists,Contact With Others,Constant contact with others,72.41,29,08/2025,,,https://www.onetonline.org/link/details/29-1291.00
+Occupations (%),Dental Hygienists,Contact With Others,Constant contact with others,96.87,17,08/2021,77.3790,99.6442,https://www.onetonline.org/link/details/29-1292.00
+Occupations (%),Naturopathic Physicians,Contact With Others,Constant contact with others,60.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1299.01
+Occupations (%),Orthoptists,Contact With Others,Constant contact with others,84.85,33,08/2026,,,https://www.onetonline.org/link/details/29-1299.02
+Occupations (%),Medical and Clinical Laboratory Technologists,Contact With Others,Constant contact with others,73.73,32,08/2025,52.9146,87.5124,https://www.onetonline.org/link/details/29-2011.00
+Occupations (%),Cytogenetic Technologists,Contact With Others,Constant contact with others,15.0,20,08/2026,,,https://www.onetonline.org/link/details/29-2011.01
+Occupations (%),Cytotechnologists,Contact With Others,Constant contact with others,22.73,22,08/2021,,,https://www.onetonline.org/link/details/29-2011.02
+Occupations (%),Histotechnologists,Contact With Others,Constant contact with others,38.1,21,08/2024,,,https://www.onetonline.org/link/details/29-2011.04
+Occupations (%),Medical and Clinical Laboratory Technicians,Contact With Others,Constant contact with others,47.31,21,08/2026,26.3588,69.2465,https://www.onetonline.org/link/details/29-2012.00
+Occupations (%),Histology Technicians,Contact With Others,Constant contact with others,36.0,25,08/2025,,,https://www.onetonline.org/link/details/29-2012.01
+Occupations (%),Cardiovascular Technologists and Technicians,Contact With Others,Constant contact with others,94.27,35,07/2014,81.4059,98.4102,https://www.onetonline.org/link/details/29-2031.00
+Occupations (%),Diagnostic Medical Sonographers,Contact With Others,Constant contact with others,97.02,23,08/2026,86.9252,99.3786,https://www.onetonline.org/link/details/29-2032.00
+Occupations (%),Nuclear Medicine Technologists,Contact With Others,Constant contact with others,90.5,40,07/2013,62.2261,98.2164,https://www.onetonline.org/link/details/29-2033.00
+Occupations (%),Radiologic Technologists and Technicians,Contact With Others,Constant contact with others,78.57,28,08/2026,,,https://www.onetonline.org/link/details/29-2034.00
+Occupations (%),Magnetic Resonance Imaging Technologists,Contact With Others,Constant contact with others,73.91,23,08/2023,,,https://www.onetonline.org/link/details/29-2035.00
+Occupations (%),Medical Dosimetrists,Contact With Others,Constant contact with others,35.0,20,08/2024,,,https://www.onetonline.org/link/details/29-2036.00
+Occupations (%),Paramedics,Contact With Others,Constant contact with others,60.0,30,08/2026,,,https://www.onetonline.org/link/details/29-2043.00
+Occupations (%),Dietetic Technicians,Contact With Others,Constant contact with others,78.2,16,08/2021,46.6919,93.6278,https://www.onetonline.org/link/details/29-2051.00
+Occupations (%),Pharmacy Technicians,Contact With Others,Constant contact with others,89.96,26,08/2021,70.2154,97.1460,https://www.onetonline.org/link/details/29-2052.00
+Occupations (%),Psychiatric Technicians,Contact With Others,Constant contact with others,74.37,22,08/2023,42.9852,91.7829,https://www.onetonline.org/link/details/29-2053.00
+Occupations (%),Surgical Technologists,Contact With Others,Constant contact with others,99.52,20,08/2026,95.5740,99.9507,https://www.onetonline.org/link/details/29-2055.00
+Occupations (%),Veterinary Technologists and Technicians,Contact With Others,Constant contact with others,82.79,33,08/2020,56.1332,94.7603,https://www.onetonline.org/link/details/29-2056.00
+Occupations (%),Ophthalmic Medical Technicians,Contact With Others,Constant contact with others,90.91,22,08/2020,,,https://www.onetonline.org/link/details/29-2057.00
+Occupations (%),Licensed Practical and Licensed Vocational Nurses,Contact With Others,Constant contact with others,82.63,36,08/2021,63.2880,92.9223,https://www.onetonline.org/link/details/29-2061.00
+Occupations (%),Medical Records Specialists,Contact With Others,Constant contact with others,46.96,27,08/2026,24.3527,70.8834,https://www.onetonline.org/link/details/29-2072.00
+Occupations (%),"Opticians, Dispensing",Contact With Others,Constant contact with others,83.33,24,08/2022,,,https://www.onetonline.org/link/details/29-2081.00
+Occupations (%),Orthotists and Prosthetists,Contact With Others,Constant contact with others,57.14,21,08/2024,,,https://www.onetonline.org/link/details/29-2091.00
+Occupations (%),Hearing Aid Specialists,Contact With Others,Constant contact with others,68.11,17,08/2020,33.5364,90.0398,https://www.onetonline.org/link/details/29-2092.00
+Occupations (%),Neurodiagnostic Technologists,Contact With Others,Constant contact with others,70.97,31,08/2022,,,https://www.onetonline.org/link/details/29-2099.01
+Occupations (%),Ophthalmic Medical Technologists,Contact With Others,Constant contact with others,75.0,20,08/2020,,,https://www.onetonline.org/link/details/29-2099.05
+Occupations (%),Patient Representatives,Contact With Others,Constant contact with others,69.23,26,08/2026,,,https://www.onetonline.org/link/details/29-2099.08
+Occupations (%),Athletic Trainers,Contact With Others,Constant contact with others,86.82,19,08/2021,43.1373,98.2814,https://www.onetonline.org/link/details/29-9091.00
+Occupations (%),Genetic Counselors,Contact With Others,Constant contact with others,66.67,21,08/2026,,,https://www.onetonline.org/link/details/29-9092.00
+Occupations (%),Surgical Assistants,Contact With Others,Constant contact with others,97.05,13,08/2026,82.6749,99.5617,https://www.onetonline.org/link/details/29-9093.00
+Occupations (%),Midwives,Contact With Others,Constant contact with others,53.74,22,08/2021,29.2518,76.5517,https://www.onetonline.org/link/details/29-9099.01
+Occupations (%),Home Health Aides,Contact With Others,Constant contact with others,79.37,15,08/2026,52.6053,93.0251,https://www.onetonline.org/link/details/31-1121.00
+Occupations (%),Personal Care Aides,Contact With Others,Constant contact with others,73.31,24,08/2023,48.8556,88.7591,https://www.onetonline.org/link/details/31-1122.00
+Occupations (%),Nursing Assistants,Contact With Others,Constant contact with others,87.02,29,08/2020,65.7812,95.8952,https://www.onetonline.org/link/details/31-1131.00
+Occupations (%),Orderlies,Contact With Others,Constant contact with others,94.66,31,07/2016,76.3447,98.9824,https://www.onetonline.org/link/details/31-1132.00
+Occupations (%),Psychiatric Aides,Contact With Others,Constant contact with others,84.49,20,08/2023,58.5283,95.4633,https://www.onetonline.org/link/details/31-1133.00
+Occupations (%),Occupational Therapy Assistants,Contact With Others,Constant contact with others,85.63,20,08/2022,59.6267,96.0094,https://www.onetonline.org/link/details/31-2011.00
+Occupations (%),Occupational Therapy Aides,Contact With Others,Constant contact with others,94.7,17,08/2020,64.9280,99.4237,https://www.onetonline.org/link/details/31-2012.00
+Occupations (%),Physical Therapist Assistants,Contact With Others,Constant contact with others,96.82,20,08/2020,79.6854,99.5775,https://www.onetonline.org/link/details/31-2021.00
+Occupations (%),Physical Therapist Aides,Contact With Others,Constant contact with others,87.78,21,08/2023,59.8355,97.1963,https://www.onetonline.org/link/details/31-2022.00
+Occupations (%),Massage Therapists,Contact With Others,Constant contact with others,60.71,28,08/2026,,,https://www.onetonline.org/link/details/31-9011.00
+Occupations (%),Dental Assistants,Contact With Others,Constant contact with others,80.78,19,08/2021,47.4797,95.1337,https://www.onetonline.org/link/details/31-9091.00
+Occupations (%),Medical Assistants,Contact With Others,Constant contact with others,100.0,20,08/2021,,,https://www.onetonline.org/link/details/31-9092.00
+Occupations (%),Medical Equipment Preparers,Contact With Others,Constant contact with others,68.44,16,08/2026,31.1165,91.2342,https://www.onetonline.org/link/details/31-9093.00
+Occupations (%),Pharmacy Aides,Contact With Others,Constant contact with others,90.35,15,08/2026,63.3988,98.0622,https://www.onetonline.org/link/details/31-9095.00
+Occupations (%),Veterinary Assistants and Laboratory Animal Caretakers,Contact With Others,Constant contact with others,67.0,24,08/2020,39.2071,86.4746,https://www.onetonline.org/link/details/31-9096.00
+Occupations (%),Phlebotomists,Contact With Others,Constant contact with others,88.0,25,08/2026,,,https://www.onetonline.org/link/details/31-9097.00
+Occupations (%),Speech-Language Pathology Assistants,Contact With Others,Constant contact with others,76.54,17,08/2022,46.3993,92.4787,https://www.onetonline.org/link/details/31-9099.01
+Occupations (%),Endoscopy Technicians,Contact With Others,Constant contact with others,73.08,26,08/2023,,,https://www.onetonline.org/link/details/31-9099.02
+Occupations (%),First-Line Supervisors of Correctional Officers,Contact With Others,Constant contact with others,84.05,28,08/2020,61.7608,94.5016,https://www.onetonline.org/link/details/33-1011.00
+Occupations (%),First-Line Supervisors of Police and Detectives,Contact With Others,Constant contact with others,77.56,30,08/2024,48.4934,92.6960,https://www.onetonline.org/link/details/33-1012.00
+Occupations (%),First-Line Supervisors of Firefighting and Prevention Workers,Contact With Others,Constant contact with others,72.92,17,08/2026,45.8877,89.5282,https://www.onetonline.org/link/details/33-1021.00
+Occupations (%),First-Line Supervisors of Security Workers,Contact With Others,Constant contact with others,98.91,21,08/2025,95.0253,99.7679,https://www.onetonline.org/link/details/33-1091.00
+Occupations (%),Firefighters,Contact With Others,Constant contact with others,38.32,28,08/2026,13.3340,71.5075,https://www.onetonline.org/link/details/33-2011.00
+Occupations (%),Fire Inspectors and Investigators,Contact With Others,Constant contact with others,92.22,46,08/2022,71.3110,98.2636,https://www.onetonline.org/link/details/33-2021.00
+Occupations (%),Forest Fire Inspectors and Prevention Specialists,Contact With Others,Constant contact with others,78.54,18,08/2019,45.2841,94.1812,https://www.onetonline.org/link/details/33-2022.00
+Occupations (%),Bailiffs,Contact With Others,Constant contact with others,79.58,17,08/2020,46.1293,94.6632,https://www.onetonline.org/link/details/33-3011.00
+Occupations (%),Correctional Officers and Jailers,Contact With Others,Constant contact with others,86.51,28,08/2023,66.4685,95.4029,https://www.onetonline.org/link/details/33-3012.00
+Occupations (%),Detectives and Criminal Investigators,Contact With Others,Constant contact with others,90.13,22,08/2026,49.3778,98.8448,https://www.onetonline.org/link/details/33-3021.00
+Occupations (%),Police Identification and Records Officers,Contact With Others,Constant contact with others,28.1,20,08/2025,16.2746,43.9939,https://www.onetonline.org/link/details/33-3021.02
+Occupations (%),Intelligence Analysts,Contact With Others,Constant contact with others,52.17,23,08/2024,,,https://www.onetonline.org/link/details/33-3021.06
+Occupations (%),Parking Enforcement Workers,Contact With Others,Constant contact with others,64.13,12,08/2026,27.8325,89.2318,https://www.onetonline.org/link/details/33-3041.00
+Occupations (%),Police and Sheriff's Patrol Officers,Contact With Others,Constant contact with others,76.69,40,08/2026,50.4127,91.4118,https://www.onetonline.org/link/details/33-3051.00
+Occupations (%),Customs and Border Protection Officers,Contact With Others,Constant contact with others,86.47,27,07/2012,59.8090,96.4852,https://www.onetonline.org/link/details/33-3051.04
+Occupations (%),Transit and Railroad Police,Contact With Others,Constant contact with others,70.14,29,07/2017,42.2714,88.2844,https://www.onetonline.org/link/details/33-3052.00
+Occupations (%),Animal Control Workers,Contact With Others,Constant contact with others,69.23,26,08/2025,,,https://www.onetonline.org/link/details/33-9011.00
+Occupations (%),Private Detectives and Investigators,Contact With Others,Constant contact with others,55.87,35,07/2015,36.8034,73.3435,https://www.onetonline.org/link/details/33-9021.00
+Occupations (%),Gambling Surveillance Officers and Gambling Investigators,Contact With Others,Constant contact with others,81.15,31,08/2019,58.4531,92.9419,https://www.onetonline.org/link/details/33-9031.00
+Occupations (%),Security Guards,Contact With Others,Constant contact with others,89.79,20,08/2023,55.1526,98.4350,https://www.onetonline.org/link/details/33-9032.00
+Occupations (%),Crossing Guards and Flaggers,Contact With Others,Constant contact with others,59.2,32,07/2016,34.0786,80.2888,https://www.onetonline.org/link/details/33-9091.00
+Occupations (%),"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",Contact With Others,Constant contact with others,62.51,32,08/2020,49.7373,73.7437,https://www.onetonline.org/link/details/33-9092.00
+Occupations (%),Transportation Security Screeners,Contact With Others,Constant contact with others,76.92,26,06/2009,,,https://www.onetonline.org/link/details/33-9093.00
+Occupations (%),School Bus Monitors,Contact With Others,Constant contact with others,81.08,36,08/2026,61.9745,91.8515,https://www.onetonline.org/link/details/33-9094.00
+Occupations (%),Retail Loss Prevention Specialists,Contact With Others,Constant contact with others,77.97,31,07/2014,55.5023,90.9423,https://www.onetonline.org/link/details/33-9099.02
+Occupations (%),Chefs and Head Cooks,Contact With Others,Constant contact with others,62.5,24,08/2025,,,https://www.onetonline.org/link/details/35-1011.00
+Occupations (%),First-Line Supervisors of Food Preparation and Serving Workers,Contact With Others,Constant contact with others,77.35,25,08/2025,45.7052,93.2671,https://www.onetonline.org/link/details/35-1012.00
+Occupations (%),"Cooks, Fast Food",Contact With Others,Constant contact with others,57.96,35,08/2026,36.6952,76.6329,https://www.onetonline.org/link/details/35-2011.00
+Occupations (%),"Cooks, Institution and Cafeteria",Contact With Others,Constant contact with others,77.07,49,08/2019,56.5776,89.6569,https://www.onetonline.org/link/details/35-2012.00
+Occupations (%),"Cooks, Private Household",Contact With Others,Constant contact with others,20.83,24,08/2023,,,https://www.onetonline.org/link/details/35-2013.00
+Occupations (%),"Cooks, Restaurant",Contact With Others,Constant contact with others,46.16,22,08/2025,22.2100,72.0245,https://www.onetonline.org/link/details/35-2014.00
+Occupations (%),Food Preparation Workers,Contact With Others,Constant contact with others,41.93,22,08/2024,15.8509,73.4598,https://www.onetonline.org/link/details/35-2021.00
+Occupations (%),Bartenders,Contact With Others,Constant contact with others,92.01,25,07/2017,61.9132,98.7889,https://www.onetonline.org/link/details/35-3011.00
+Occupations (%),Fast Food and Counter Workers,Contact With Others,Constant contact with others,89.33,38,08/2025,64.3923,97.4864,https://www.onetonline.org/link/details/35-3023.00
+Occupations (%),Baristas,Contact With Others,Constant contact with others,100.0,21,08/2026,,,https://www.onetonline.org/link/details/35-3023.01
+Occupations (%),Waiters and Waitresses,Contact With Others,Constant contact with others,94.74,40,08/2025,76.1996,99.0240,https://www.onetonline.org/link/details/35-3031.00
+Occupations (%),"Food Servers, Nonrestaurant",Contact With Others,Constant contact with others,70.73,29,08/2020,50.6917,85.0345,https://www.onetonline.org/link/details/35-3041.00
+Occupations (%),Dining Room and Cafeteria Attendants and Bartender Helpers,Contact With Others,Constant contact with others,80.33,17,08/2021,48.7387,94.6072,https://www.onetonline.org/link/details/35-9011.00
+Occupations (%),Dishwashers,Contact With Others,Constant contact with others,43.31,24,08/2025,14.8963,76.9294,https://www.onetonline.org/link/details/35-9021.00
+Occupations (%),"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",Contact With Others,Constant contact with others,93.07,23,08/2025,76.4365,98.2336,https://www.onetonline.org/link/details/35-9031.00
+Occupations (%),First-Line Supervisors of Housekeeping and Janitorial Workers,Contact With Others,Constant contact with others,65.21,22,08/2020,29.1729,89.5105,https://www.onetonline.org/link/details/37-1011.00
+Occupations (%),"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Contact With Others,Constant contact with others,82.15,17,08/2021,49.4823,95.5787,https://www.onetonline.org/link/details/37-1012.00
+Occupations (%),"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Contact With Others,Constant contact with others,38.68,24,08/2023,14.5418,70.0383,https://www.onetonline.org/link/details/37-2011.00
+Occupations (%),Maids and Housekeeping Cleaners,Contact With Others,Constant contact with others,33.5,27,08/2020,15.5541,57.9534,https://www.onetonline.org/link/details/37-2012.00
+Occupations (%),Pest Control Workers,Contact With Others,Constant contact with others,54.7,43,07/2015,36.1889,71.9912,https://www.onetonline.org/link/details/37-2021.00
+Occupations (%),"Pesticide Handlers, Sprayers, and Applicators, Vegetation",Contact With Others,Constant contact with others,42.31,15,08/2026,13.8685,76.9568,https://www.onetonline.org/link/details/37-3012.00
+Occupations (%),Tree Trimmers and Pruners,Contact With Others,Constant contact with others,69.0,18,08/2018,32.9339,90.9836,https://www.onetonline.org/link/details/37-3013.00
+Occupations (%),First-Line Supervisors of Gambling Services Workers,Contact With Others,Constant contact with others,91.68,29,08/2022,74.0971,97.6988,https://www.onetonline.org/link/details/39-1013.00
+Occupations (%),"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",Contact With Others,Constant contact with others,85.97,36,08/2026,65.3822,95.2114,https://www.onetonline.org/link/details/39-1014.00
+Occupations (%),First-Line Supervisors of Personal Service Workers,Contact With Others,Constant contact with others,100.0,16,08/2024,,,https://www.onetonline.org/link/details/39-1022.00
+Occupations (%),Animal Trainers,Contact With Others,Constant contact with others,56.83,39,07/2014,33.2365,77.6884,https://www.onetonline.org/link/details/39-2011.00
+Occupations (%),Animal Caretakers,Contact With Others,Constant contact with others,76.8,35,08/2019,55.7660,89.6873,https://www.onetonline.org/link/details/39-2021.00
+Occupations (%),Gambling Dealers,Contact With Others,Constant contact with others,86.93,26,08/2019,64.4706,96.0569,https://www.onetonline.org/link/details/39-3011.00
+Occupations (%),Gambling and Sports Book Writers and Runners,Contact With Others,Constant contact with others,80.57,26,07/2014,45.0917,95.4424,https://www.onetonline.org/link/details/39-3012.00
+Occupations (%),Motion Picture Projectionists,Contact With Others,Constant contact with others,27.19,26,08/2020,11.6256,51.4466,https://www.onetonline.org/link/details/39-3021.00
+Occupations (%),"Ushers, Lobby Attendants, and Ticket Takers",Contact With Others,Constant contact with others,90.31,19,08/2026,49.0798,98.9028,https://www.onetonline.org/link/details/39-3031.00
+Occupations (%),Amusement and Recreation Attendants,Contact With Others,Constant contact with others,96.2,24,08/2020,81.8846,99.3006,https://www.onetonline.org/link/details/39-3091.00
+Occupations (%),Costume Attendants,Contact With Others,Constant contact with others,63.28,35,07/2016,37.6780,83.0831,https://www.onetonline.org/link/details/39-3092.00
+Occupations (%),"Locker Room, Coatroom, and Dressing Room Attendants",Contact With Others,Constant contact with others,88.36,21,08/2026,56.2153,97.8216,https://www.onetonline.org/link/details/39-3093.00
+Occupations (%),Embalmers,Contact With Others,Constant contact with others,67.15,19,08/2021,39.1026,86.6835,https://www.onetonline.org/link/details/39-4011.00
+Occupations (%),Funeral Attendants,Contact With Others,Constant contact with others,53.85,21,08/2024,27.3217,78.3572,https://www.onetonline.org/link/details/39-4021.00
+Occupations (%),"Morticians, Undertakers, and Funeral Arrangers",Contact With Others,Constant contact with others,77.39,23,08/2024,42.6350,94.0356,https://www.onetonline.org/link/details/39-4031.00
+Occupations (%),Barbers,Contact With Others,Constant contact with others,78.79,33,08/2026,,,https://www.onetonline.org/link/details/39-5011.00
+Occupations (%),"Hairdressers, Hairstylists, and Cosmetologists",Contact With Others,Constant contact with others,87.51,14,08/2026,39.3566,98.6963,https://www.onetonline.org/link/details/39-5012.00
+Occupations (%),"Makeup Artists, Theatrical and Performance",Contact With Others,Constant contact with others,76.19,21,08/2025,,,https://www.onetonline.org/link/details/39-5091.00
+Occupations (%),Shampooers,Contact With Others,Constant contact with others,97.4,35,06/2008,83.4066,99.6435,https://www.onetonline.org/link/details/39-5093.00
+Occupations (%),Skincare Specialists,Contact With Others,Constant contact with others,99.33,15,08/2025,93.5368,99.9346,https://www.onetonline.org/link/details/39-5094.00
+Occupations (%),Baggage Porters and Bellhops,Contact With Others,Constant contact with others,63.68,16,08/2018,30.3480,87.5877,https://www.onetonline.org/link/details/39-6011.00
+Occupations (%),Concierges,Contact With Others,Constant contact with others,77.27,22,08/2025,,,https://www.onetonline.org/link/details/39-6012.00
+Occupations (%),Tour Guides and Escorts,Contact With Others,Constant contact with others,69.34,25,08/2020,47.1079,85.1750,https://www.onetonline.org/link/details/39-7011.00
+Occupations (%),Travel Guides,Contact With Others,Constant contact with others,80.68,21,08/2022,36.5240,96.8063,https://www.onetonline.org/link/details/39-7012.00
+Occupations (%),Childcare Workers,Contact With Others,Constant contact with others,83.12,64,08/2018,61.5745,93.7969,https://www.onetonline.org/link/details/39-9011.00
+Occupations (%),Nannies,Contact With Others,Constant contact with others,70.83,24,08/2023,,,https://www.onetonline.org/link/details/39-9011.01
+Occupations (%),Exercise Trainers and Group Fitness Instructors,Contact With Others,Constant contact with others,85.71,21,08/2025,,,https://www.onetonline.org/link/details/39-9031.00
+Occupations (%),Recreation Workers,Contact With Others,Constant contact with others,82.69,25,07/2017,53.4224,95.2148,https://www.onetonline.org/link/details/39-9032.00
+Occupations (%),Residential Advisors,Contact With Others,Constant contact with others,63.9,31,08/2019,35.9915,84.7867,https://www.onetonline.org/link/details/39-9041.00
+Occupations (%),First-Line Supervisors of Retail Sales Workers,Contact With Others,Constant contact with others,85.26,22,08/2018,43.2573,97.7728,https://www.onetonline.org/link/details/41-1011.00
+Occupations (%),First-Line Supervisors of Non-Retail Sales Workers,Contact With Others,Constant contact with others,72.61,35,08/2020,47.0776,88.7652,https://www.onetonline.org/link/details/41-1012.00
+Occupations (%),Cashiers,Contact With Others,Constant contact with others,96.31,20,08/2024,72.5196,99.6139,https://www.onetonline.org/link/details/41-2011.00
+Occupations (%),Gambling Change Persons and Booth Cashiers,Contact With Others,Constant contact with others,86.94,30,08/2019,64.0403,96.1371,https://www.onetonline.org/link/details/41-2012.00
+Occupations (%),Counter and Rental Clerks,Contact With Others,Constant contact with others,90.72,21,08/2019,59.9924,98.4558,https://www.onetonline.org/link/details/41-2021.00
+Occupations (%),Parts Salespersons,Contact With Others,Constant contact with others,100.0,18,08/2023,,,https://www.onetonline.org/link/details/41-2022.00
+Occupations (%),Retail Salespersons,Contact With Others,Constant contact with others,88.79,30,08/2018,52.6677,98.2584,https://www.onetonline.org/link/details/41-2031.00
+Occupations (%),Advertising Sales Agents,Contact With Others,Constant contact with others,78.99,24,08/2026,55.7950,91.8044,https://www.onetonline.org/link/details/41-3011.00
+Occupations (%),Insurance Sales Agents,Contact With Others,Constant contact with others,73.36,18,08/2018,35.2475,93.3026,https://www.onetonline.org/link/details/41-3021.00
+Occupations (%),"Securities, Commodities, and Financial Services Sales Agents",Contact With Others,Constant contact with others,78.35,94,08/2022,64.8922,87.6317,https://www.onetonline.org/link/details/41-3031.00
+Occupations (%),Travel Agents,Contact With Others,Constant contact with others,58.63,22,07/2016,28.9516,83.1336,https://www.onetonline.org/link/details/41-3041.00
+Occupations (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Contact With Others,Constant contact with others,96.82,31,08/2026,89.4691,99.0925,https://www.onetonline.org/link/details/41-3091.00
+Occupations (%),"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",Contact With Others,Constant contact with others,56.56,29,07/2014,33.6223,76.9973,https://www.onetonline.org/link/details/41-4011.00
+Occupations (%),Solar Sales Representatives and Assessors,Contact With Others,Constant contact with others,97.15,18,08/2024,85.8747,99.4807,https://www.onetonline.org/link/details/41-4011.07
+Occupations (%),"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Contact With Others,Constant contact with others,100.0,23,08/2020,,,https://www.onetonline.org/link/details/41-4012.00
+Occupations (%),Demonstrators and Product Promoters,Contact With Others,Constant contact with others,88.5,19,07/2016,64.5436,97.0154,https://www.onetonline.org/link/details/41-9011.00
+Occupations (%),Models,Contact With Others,Constant contact with others,78.3,16,08/2021,48.2281,93.3199,https://www.onetonline.org/link/details/41-9012.00
+Occupations (%),Real Estate Brokers,Contact With Others,Constant contact with others,77.74,15,08/2026,48.4247,92.8494,https://www.onetonline.org/link/details/41-9021.00
+Occupations (%),Real Estate Sales Agents,Contact With Others,Constant contact with others,81.82,22,08/2026,,,https://www.onetonline.org/link/details/41-9022.00
+Occupations (%),Sales Engineers,Contact With Others,Constant contact with others,59.67,17,08/2022,26.3211,85.9725,https://www.onetonline.org/link/details/41-9031.00
+Occupations (%),Telemarketers,Contact With Others,Constant contact with others,87.82,15,08/2023,54.1507,97.7781,https://www.onetonline.org/link/details/41-9041.00
+Occupations (%),"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Contact With Others,Constant contact with others,52.17,23,08/2018,,,https://www.onetonline.org/link/details/41-9091.00
+Occupations (%),First-Line Supervisors of Office and Administrative Support Workers,Contact With Others,Constant contact with others,73.87,46,07/2015,45.4174,90.5706,https://www.onetonline.org/link/details/43-1011.00
+Occupations (%),"Switchboard Operators, Including Answering Service",Contact With Others,Constant contact with others,98.73,27,08/2022,94.1293,99.7342,https://www.onetonline.org/link/details/43-2011.00
+Occupations (%),Telephone Operators,Contact With Others,Constant contact with others,100.0,17,08/2024,,,https://www.onetonline.org/link/details/43-2021.00
+Occupations (%),Bill and Account Collectors,Contact With Others,Constant contact with others,94.01,26,08/2018,76.3906,98.7025,https://www.onetonline.org/link/details/43-3011.00
+Occupations (%),Billing and Posting Clerks,Contact With Others,Constant contact with others,55.52,30,08/2026,38.9295,70.9606,https://www.onetonline.org/link/details/43-3021.00
+Occupations (%),"Bookkeeping, Accounting, and Auditing Clerks",Contact With Others,Constant contact with others,66.19,46,07/2017,35.6871,87.3565,https://www.onetonline.org/link/details/43-3031.00
+Occupations (%),Gambling Cage Workers,Contact With Others,Constant contact with others,95.98,23,08/2023,73.1744,99.5246,https://www.onetonline.org/link/details/43-3041.00
+Occupations (%),Payroll and Timekeeping Clerks,Contact With Others,Constant contact with others,31.74,24,08/2022,12.7381,59.7037,https://www.onetonline.org/link/details/43-3051.00
+Occupations (%),Procurement Clerks,Contact With Others,Constant contact with others,63.58,20,08/2022,24.9245,90.1805,https://www.onetonline.org/link/details/43-3061.00
+Occupations (%),Tellers,Contact With Others,Constant contact with others,96.25,24,08/2018,82.5690,99.2853,https://www.onetonline.org/link/details/43-3071.00
+Occupations (%),Brokerage Clerks,Contact With Others,Constant contact with others,84.42,19,07/2014,57.1513,95.6555,https://www.onetonline.org/link/details/43-4011.00
+Occupations (%),Correspondence Clerks,Contact With Others,Constant contact with others,79.34,17,08/2023,53.0563,92.8842,https://www.onetonline.org/link/details/43-4021.00
+Occupations (%),"Court, Municipal, and License Clerks",Contact With Others,Constant contact with others,81.55,19,08/2026,44.4362,96.0659,https://www.onetonline.org/link/details/43-4031.00
+Occupations (%),"Eligibility Interviewers, Government Programs",Contact With Others,Constant contact with others,59.82,27,08/2023,34.3074,80.9266,https://www.onetonline.org/link/details/43-4061.00
+Occupations (%),File Clerks,Contact With Others,Constant contact with others,70.18,22,08/2025,32.0439,92.1562,https://www.onetonline.org/link/details/43-4071.00
+Occupations (%),"Interviewers, Except Eligibility and Loan",Contact With Others,Constant contact with others,100.0,21,08/2021,,,https://www.onetonline.org/link/details/43-4111.00
+Occupations (%),"Library Assistants, Clerical",Contact With Others,Constant contact with others,65.25,31,08/2018,42.6934,82.5499,https://www.onetonline.org/link/details/43-4121.00
+Occupations (%),New Accounts Clerks,Contact With Others,Constant contact with others,88.61,17,08/2020,42.8878,98.7734,https://www.onetonline.org/link/details/43-4141.00
+Occupations (%),"Human Resources Assistants, Except Payroll and Timekeeping",Contact With Others,Constant contact with others,91.17,33,07/2017,71.0227,97.7533,https://www.onetonline.org/link/details/43-4161.00
+Occupations (%),Receptionists and Information Clerks,Contact With Others,Constant contact with others,87.87,32,08/2023,51.5728,98.0115,https://www.onetonline.org/link/details/43-4171.00
+Occupations (%),Reservation and Transportation Ticket Agents and Travel Clerks,Contact With Others,Constant contact with others,99.38,20,07/2013,94.6109,99.9317,https://www.onetonline.org/link/details/43-4181.00
+Occupations (%),Cargo and Freight Agents,Contact With Others,Constant contact with others,59.95,18,08/2021,25.4473,86.7819,https://www.onetonline.org/link/details/43-5011.00
+Occupations (%),Freight Forwarders,Contact With Others,Constant contact with others,69.63,17,08/2024,40.8866,88.3740,https://www.onetonline.org/link/details/43-5011.01
+Occupations (%),Couriers and Messengers,Contact With Others,Constant contact with others,69.94,20,07/2016,42.2127,88.1081,https://www.onetonline.org/link/details/43-5021.00
+Occupations (%),Public Safety Telecommunicators,Contact With Others,Constant contact with others,99.0,24,08/2023,96.5972,99.7084,https://www.onetonline.org/link/details/43-5031.00
+Occupations (%),"Dispatchers, Except Police, Fire, and Ambulance",Contact With Others,Constant contact with others,92.38,20,08/2021,57.4320,99.0911,https://www.onetonline.org/link/details/43-5032.00
+Occupations (%),Postal Service Clerks,Contact With Others,Constant contact with others,89.83,36,07/2016,64.9010,97.6857,https://www.onetonline.org/link/details/43-5051.00
+Occupations (%),Postal Service Mail Carriers,Contact With Others,Constant contact with others,40.72,45,07/2016,26.0699,57.2246,https://www.onetonline.org/link/details/43-5052.00
+Occupations (%),"Postal Service Mail Sorters, Processors, and Processing Machine Operators",Contact With Others,Constant contact with others,42.19,44,07/2016,29.5038,55.9993,https://www.onetonline.org/link/details/43-5053.00
+Occupations (%),"Production, Planning, and Expediting Clerks",Contact With Others,Constant contact with others,64.79,25,08/2022,40.8550,83.0584,https://www.onetonline.org/link/details/43-5061.00
+Occupations (%),"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",Contact With Others,Constant contact with others,66.1,31,08/2018,44.6262,82.5144,https://www.onetonline.org/link/details/43-5111.00
+Occupations (%),Executive Secretaries and Executive Administrative Assistants,Contact With Others,Constant contact with others,80.41,45,07/2017,61.0992,91.4737,https://www.onetonline.org/link/details/43-6011.00
+Occupations (%),Legal Secretaries and Administrative Assistants,Contact With Others,Constant contact with others,61.08,20,08/2024,26.7028,87.1108,https://www.onetonline.org/link/details/43-6012.00
+Occupations (%),Medical Secretaries and Administrative Assistants,Contact With Others,Constant contact with others,74.05,30,08/2021,35.1195,93.7649,https://www.onetonline.org/link/details/43-6013.00
+Occupations (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Contact With Others,Constant contact with others,87.31,54,08/2019,60.4676,96.8682,https://www.onetonline.org/link/details/43-6014.00
+Occupations (%),Word Processors and Typists,Contact With Others,Constant contact with others,69.19,16,08/2026,37.9307,89.1943,https://www.onetonline.org/link/details/43-9022.00
+Occupations (%),Desktop Publishers,Contact With Others,Constant contact with others,48.19,22,08/2021,23.1963,74.1240,https://www.onetonline.org/link/details/43-9031.00
+Occupations (%),Insurance Claims and Policy Processing Clerks,Contact With Others,Constant contact with others,60.34,52,08/2022,40.5316,77.2522,https://www.onetonline.org/link/details/43-9041.00
+Occupations (%),"Mail Clerks and Mail Machine Operators, Except Postal Service",Contact With Others,Constant contact with others,79.42,31,07/2016,50.6287,93.5568,https://www.onetonline.org/link/details/43-9051.00
+Occupations (%),"Office Clerks, General",Contact With Others,Constant contact with others,81.74,82,08/2018,63.7106,91.9405,https://www.onetonline.org/link/details/43-9061.00
+Occupations (%),"Office Machine Operators, Except Computer",Contact With Others,Constant contact with others,51.36,19,07/2017,32.3019,70.0317,https://www.onetonline.org/link/details/43-9071.00
+Occupations (%),Proofreaders and Copy Markers,Contact With Others,Constant contact with others,72.95,18,07/2016,35.4144,92.9888,https://www.onetonline.org/link/details/43-9081.00
+Occupations (%),Statistical Assistants,Contact With Others,Constant contact with others,41.31,37,07/2015,19.4815,67.1854,https://www.onetonline.org/link/details/43-9111.00
+Occupations (%),"First-Line Supervisors of Farming, Fishing, and Forestry Workers",Contact With Others,Constant contact with others,54.8,99,08/2022,39.0251,69.6721,https://www.onetonline.org/link/details/45-1011.00
+Occupations (%),Agricultural Inspectors,Contact With Others,Constant contact with others,75.55,31,07/2013,54.6899,88.7777,https://www.onetonline.org/link/details/45-2011.00
+Occupations (%),Animal Breeders,Contact With Others,Constant contact with others,28.92,17,08/2018,8.3891,64.3862,https://www.onetonline.org/link/details/45-2021.00
+Occupations (%),"Graders and Sorters, Agricultural Products",Contact With Others,Constant contact with others,20.99,20,07/2017,7.1805,47.7046,https://www.onetonline.org/link/details/45-2041.00
+Occupations (%),Agricultural Equipment Operators,Contact With Others,Constant contact with others,39.99,23,08/2019,13.3932,74.1699,https://www.onetonline.org/link/details/45-2091.00
+Occupations (%),"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Contact With Others,Constant contact with others,35.34,49,08/2022,15.4560,62.0318,https://www.onetonline.org/link/details/45-2092.00
+Occupations (%),"Farmworkers, Farm, Ranch, and Aquacultural Animals",Contact With Others,Constant contact with others,28.67,27,08/2019,8.4027,63.7795,https://www.onetonline.org/link/details/45-2093.00
+Occupations (%),Fishing and Hunting Workers,Contact With Others,Constant contact with others,45.0,20,08/2025,,,https://www.onetonline.org/link/details/45-3031.00
+Occupations (%),Forest and Conservation Workers,Contact With Others,Constant contact with others,48.22,21,08/2023,19.9562,77.6732,https://www.onetonline.org/link/details/45-4011.00
+Occupations (%),Fallers,Contact With Others,Constant contact with others,12.72,13,08/2026,2.6658,43.6607,https://www.onetonline.org/link/details/45-4021.00
+Occupations (%),Logging Equipment Operators,Contact With Others,Constant contact with others,56.45,18,07/2017,30.9258,78.9649,https://www.onetonline.org/link/details/45-4022.00
+Occupations (%),Log Graders and Scalers,Contact With Others,Constant contact with others,49.63,27,07/2017,24.9094,74.5370,https://www.onetonline.org/link/details/45-4023.00
+Occupations (%),First-Line Supervisors of Construction Trades and Extraction Workers,Contact With Others,Constant contact with others,97.01,33,08/2020,89.1054,99.2294,https://www.onetonline.org/link/details/47-1011.00
+Occupations (%),Solar Energy Installation Managers,Contact With Others,Constant contact with others,84.94,19,08/2024,44.5835,97.5327,https://www.onetonline.org/link/details/47-1011.03
+Occupations (%),Boilermakers,Contact With Others,Constant contact with others,72.97,17,08/2025,41.3371,91.1830,https://www.onetonline.org/link/details/47-2011.00
+Occupations (%),Brickmasons and Blockmasons,Contact With Others,Constant contact with others,26.39,16,08/2018,6.6698,64.2636,https://www.onetonline.org/link/details/47-2021.00
+Occupations (%),Carpenters,Contact With Others,Constant contact with others,84.37,42,08/2022,64.8793,94.0377,https://www.onetonline.org/link/details/47-2031.00
+Occupations (%),Carpet Installers,Contact With Others,Constant contact with others,51.81,22,07/2011,23.0506,79.4156,https://www.onetonline.org/link/details/47-2041.00
+Occupations (%),Floor Sanders and Finishers,Contact With Others,Constant contact with others,37.95,17,08/2021,16.2981,65.7682,https://www.onetonline.org/link/details/47-2043.00
+Occupations (%),Tile and Stone Setters,Contact With Others,Constant contact with others,25.81,21,08/2023,8.7554,55.7678,https://www.onetonline.org/link/details/47-2044.00
+Occupations (%),Cement Masons and Concrete Finishers,Contact With Others,Constant contact with others,59.38,18,08/2018,23.8791,87.2007,https://www.onetonline.org/link/details/47-2051.00
+Occupations (%),Terrazzo Workers and Finishers,Contact With Others,Constant contact with others,24.83,23,07/2015,4.9592,67.6384,https://www.onetonline.org/link/details/47-2053.00
+Occupations (%),Construction Laborers,Contact With Others,Constant contact with others,58.27,21,08/2020,47.1646,68.5866,https://www.onetonline.org/link/details/47-2061.00
+Occupations (%),"Paving, Surfacing, and Tamping Equipment Operators",Contact With Others,Constant contact with others,28.93,15,08/2020,6.8355,69.3049,https://www.onetonline.org/link/details/47-2071.00
+Occupations (%),Pile Driver Operators,Contact With Others,Constant contact with others,70.22,24,08/2018,49.4092,85.0537,https://www.onetonline.org/link/details/47-2072.00
+Occupations (%),Operating Engineers and Other Construction Equipment Operators,Contact With Others,Constant contact with others,67.44,22,08/2020,63.6350,71.0247,https://www.onetonline.org/link/details/47-2073.00
+Occupations (%),Drywall and Ceiling Tile Installers,Contact With Others,Constant contact with others,88.17,15,08/2026,62.0502,97.1430,https://www.onetonline.org/link/details/47-2081.00
+Occupations (%),Tapers,Contact With Others,Constant contact with others,19.38,15,08/2026,5.4812,49.8960,https://www.onetonline.org/link/details/47-2082.00
+Occupations (%),Electricians,Contact With Others,Constant contact with others,78.29,18,08/2022,33.8082,96.2226,https://www.onetonline.org/link/details/47-2111.00
+Occupations (%),Glaziers,Contact With Others,Constant contact with others,55.03,25,08/2023,36.2916,72.4376,https://www.onetonline.org/link/details/47-2121.00
+Occupations (%),"Insulation Workers, Floor, Ceiling, and Wall",Contact With Others,Constant contact with others,36.37,22,07/2015,12.9922,68.6321,https://www.onetonline.org/link/details/47-2131.00
+Occupations (%),"Insulation Workers, Mechanical",Contact With Others,Constant contact with others,32.87,32,08/2023,22.4031,45.3593,https://www.onetonline.org/link/details/47-2132.00
+Occupations (%),Paperhangers,Contact With Others,Constant contact with others,23.87,28,06/2008,10.8067,44.7845,https://www.onetonline.org/link/details/47-2142.00
+Occupations (%),Pipelayers,Contact With Others,Constant contact with others,62.87,14,08/2025,27.5691,88.2775,https://www.onetonline.org/link/details/47-2151.00
+Occupations (%),"Plumbers, Pipefitters, and Steamfitters",Contact With Others,Constant contact with others,54.43,45,08/2022,32.0432,75.1656,https://www.onetonline.org/link/details/47-2152.00
+Occupations (%),Solar Thermal Installers and Technicians,Contact With Others,Constant contact with others,44.02,15,07/2015,15.6300,76.9432,https://www.onetonline.org/link/details/47-2152.04
+Occupations (%),Roofers,Contact With Others,Constant contact with others,80.91,17,08/2026,59.3184,92.4955,https://www.onetonline.org/link/details/47-2181.00
+Occupations (%),Sheet Metal Workers,Contact With Others,Constant contact with others,28.69,15,08/2023,10.9090,56.9214,https://www.onetonline.org/link/details/47-2211.00
+Occupations (%),Structural Iron and Steel Workers,Contact With Others,Constant contact with others,38.03,13,08/2026,19.8553,60.3246,https://www.onetonline.org/link/details/47-2221.00
+Occupations (%),Solar Photovoltaic Installers,Contact With Others,Constant contact with others,38.5,24,08/2024,16.8754,65.8724,https://www.onetonline.org/link/details/47-2231.00
+Occupations (%),"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",Contact With Others,Constant contact with others,43.21,23,07/2013,23.4536,65.3973,https://www.onetonline.org/link/details/47-3011.00
+Occupations (%),Helpers--Carpenters,Contact With Others,Constant contact with others,60.82,20,07/2013,30.7571,84.4408,https://www.onetonline.org/link/details/47-3012.00
+Occupations (%),Helpers--Electricians,Contact With Others,Constant contact with others,55.88,24,08/2023,35.4701,74.4850,https://www.onetonline.org/link/details/47-3013.00
+Occupations (%),"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",Contact With Others,Constant contact with others,73.47,29,06/2007,45.9471,90.0239,https://www.onetonline.org/link/details/47-3014.00
+Occupations (%),Helpers--Roofers,Contact With Others,Constant contact with others,41.37,17,08/2026,22.7855,62.7815,https://www.onetonline.org/link/details/47-3016.00
+Occupations (%),Construction and Building Inspectors,Contact With Others,Constant contact with others,48.0,25,08/2024,,,https://www.onetonline.org/link/details/47-4011.00
+Occupations (%),Energy Auditors,Contact With Others,Constant contact with others,37.93,29,08/2022,,,https://www.onetonline.org/link/details/47-4011.01
+Occupations (%),Elevator and Escalator Installers and Repairers,Contact With Others,Constant contact with others,51.81,19,08/2023,21.7812,80.5871,https://www.onetonline.org/link/details/47-4021.00
+Occupations (%),Fence Erectors,Contact With Others,Constant contact with others,65.26,18,08/2019,53.7610,75.2198,https://www.onetonline.org/link/details/47-4031.00
+Occupations (%),Hazardous Materials Removal Workers,Contact With Others,Constant contact with others,55.41,14,08/2026,26.1910,81.3185,https://www.onetonline.org/link/details/47-4041.00
+Occupations (%),Highway Maintenance Workers,Contact With Others,Constant contact with others,67.66,28,07/2017,38.7425,87.3747,https://www.onetonline.org/link/details/47-4051.00
+Occupations (%),Rail-Track Laying and Maintenance Equipment Operators,Contact With Others,Constant contact with others,41.76,16,08/2026,14.2802,75.5233,https://www.onetonline.org/link/details/47-4061.00
+Occupations (%),Septic Tank Servicers and Sewer Pipe Cleaners,Contact With Others,Constant contact with others,67.67,23,07/2017,45.9861,83.7250,https://www.onetonline.org/link/details/47-4071.00
+Occupations (%),Segmental Pavers,Contact With Others,Constant contact with others,63.8,19,06/2008,35.1694,85.1266,https://www.onetonline.org/link/details/47-4091.00
+Occupations (%),Weatherization Installers and Technicians,Contact With Others,Constant contact with others,60.87,23,08/2020,,,https://www.onetonline.org/link/details/47-4099.03
+Occupations (%),"Derrick Operators, Oil and Gas",Contact With Others,Constant contact with others,65.38,12,08/2026,27.2167,90.5122,https://www.onetonline.org/link/details/47-5011.00
+Occupations (%),"Rotary Drill Operators, Oil and Gas",Contact With Others,Constant contact with others,66.43,27,12/2005,47.9578,80.9559,https://www.onetonline.org/link/details/47-5012.00
+Occupations (%),"Service Unit Operators, Oil and Gas",Contact With Others,Constant contact with others,84.27,18,07/2013,44.5036,97.2832,https://www.onetonline.org/link/details/47-5013.00
+Occupations (%),"Excavating and Loading Machine and Dragline Operators, Surface Mining",Contact With Others,Constant contact with others,65.81,28,07/2013,42.9451,83.1185,https://www.onetonline.org/link/details/47-5022.00
+Occupations (%),"Earth Drillers, Except Oil and Gas",Contact With Others,Constant contact with others,39.33,20,07/2017,15.8233,69.0951,https://www.onetonline.org/link/details/47-5023.00
+Occupations (%),"Explosives Workers, Ordnance Handling Experts, and Blasters",Contact With Others,Constant contact with others,50.0,24,06/2006,,,https://www.onetonline.org/link/details/47-5032.00
+Occupations (%),Continuous Mining Machine Operators,Contact With Others,Constant contact with others,57.76,21,07/2016,33.3168,78.9090,https://www.onetonline.org/link/details/47-5041.00
+Occupations (%),"Roof Bolters, Mining",Contact With Others,Constant contact with others,56.2,15,07/2017,30.1920,79.1896,https://www.onetonline.org/link/details/47-5043.00
+Occupations (%),"Loading and Moving Machine Operators, Underground Mining",Contact With Others,Constant contact with others,40.7,38,08/2022,20.7586,64.2668,https://www.onetonline.org/link/details/47-5044.00
+Occupations (%),"Rock Splitters, Quarry",Contact With Others,Constant contact with others,20.78,14,06/2008,3.9383,62.6492,https://www.onetonline.org/link/details/47-5051.00
+Occupations (%),"Roustabouts, Oil and Gas",Contact With Others,Constant contact with others,84.01,17,08/2023,49.4103,96.5846,https://www.onetonline.org/link/details/47-5071.00
+Occupations (%),Helpers--Extraction Workers,Contact With Others,Constant contact with others,71.75,16,08/2018,43.8043,89.2143,https://www.onetonline.org/link/details/47-5081.00
+Occupations (%),"First-Line Supervisors of Mechanics, Installers, and Repairers",Contact With Others,Constant contact with others,89.98,44,08/2021,75.0009,96.4164,https://www.onetonline.org/link/details/49-1011.00
+Occupations (%),"Computer, Automated Teller, and Office Machine Repairers",Contact With Others,Constant contact with others,36.02,24,07/2015,12.4643,68.9948,https://www.onetonline.org/link/details/49-2011.00
+Occupations (%),"Radio, Cellular, and Tower Equipment Installers and Repairers",Contact With Others,Constant contact with others,49.42,22,08/2022,26.5994,72.4876,https://www.onetonline.org/link/details/49-2021.00
+Occupations (%),"Telecommunications Equipment Installers and Repairers, Except Line Installers",Contact With Others,Constant contact with others,27.98,22,08/2026,9.1110,60.0804,https://www.onetonline.org/link/details/49-2022.00
+Occupations (%),Avionics Technicians,Contact With Others,Constant contact with others,69.33,12,08/2026,27.7675,93.0048,https://www.onetonline.org/link/details/49-2091.00
+Occupations (%),"Electric Motor, Power Tool, and Related Repairers",Contact With Others,Constant contact with others,51.48,24,07/2017,27.5449,74.7574,https://www.onetonline.org/link/details/49-2092.00
+Occupations (%),"Electrical and Electronics Installers and Repairers, Transportation Equipment",Contact With Others,Constant contact with others,56.46,17,08/2019,24.6699,83.7013,https://www.onetonline.org/link/details/49-2093.00
+Occupations (%),"Electrical and Electronics Repairers, Commercial and Industrial Equipment",Contact With Others,Constant contact with others,68.83,20,08/2021,34.6797,90.1823,https://www.onetonline.org/link/details/49-2094.00
+Occupations (%),"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",Contact With Others,Constant contact with others,74.97,28,07/2017,44.9853,91.6488,https://www.onetonline.org/link/details/49-2095.00
+Occupations (%),Audiovisual Equipment Installers and Repairers,Contact With Others,Constant contact with others,37.61,15,08/2023,12.2456,72.2537,https://www.onetonline.org/link/details/49-2097.00
+Occupations (%),Security and Fire Alarm Systems Installers,Contact With Others,Constant contact with others,72.19,23,07/2015,45.1389,89.1157,https://www.onetonline.org/link/details/49-2098.00
+Occupations (%),Aircraft Mechanics and Service Technicians,Contact With Others,Constant contact with others,62.93,21,08/2025,27.6666,88.2872,https://www.onetonline.org/link/details/49-3011.00
+Occupations (%),Automotive Body and Related Repairers,Contact With Others,Constant contact with others,39.23,15,08/2019,17.6688,66.0167,https://www.onetonline.org/link/details/49-3021.00
+Occupations (%),Automotive Service Technicians and Mechanics,Contact With Others,Constant contact with others,29.87,23,08/2026,11.0581,59.3368,https://www.onetonline.org/link/details/49-3023.00
+Occupations (%),Bus and Truck Mechanics and Diesel Engine Specialists,Contact With Others,Constant contact with others,51.38,27,08/2022,24.1707,77.7918,https://www.onetonline.org/link/details/49-3031.00
+Occupations (%),Farm Equipment Mechanics and Service Technicians,Contact With Others,Constant contact with others,63.21,31,08/2025,26.3014,89.2175,https://www.onetonline.org/link/details/49-3041.00
+Occupations (%),"Mobile Heavy Equipment Mechanics, Except Engines",Contact With Others,Constant contact with others,50.16,48,07/2017,31.3800,68.8929,https://www.onetonline.org/link/details/49-3042.00
+Occupations (%),Rail Car Repairers,Contact With Others,Constant contact with others,56.19,28,08/2019,36.5943,74.0259,https://www.onetonline.org/link/details/49-3043.00
+Occupations (%),Motorboat Mechanics and Service Technicians,Contact With Others,Constant contact with others,53.39,32,07/2015,34.6839,71.1904,https://www.onetonline.org/link/details/49-3051.00
+Occupations (%),Motorcycle Mechanics,Contact With Others,Constant contact with others,77.79,16,08/2021,52.2822,91.8045,https://www.onetonline.org/link/details/49-3052.00
+Occupations (%),Outdoor Power Equipment and Other Small Engine Mechanics,Contact With Others,Constant contact with others,75.55,17,08/2018,38.4997,93.8456,https://www.onetonline.org/link/details/49-3053.00
+Occupations (%),Bicycle Repairers,Contact With Others,Constant contact with others,40.88,12,08/2026,18.2648,68.1521,https://www.onetonline.org/link/details/49-3091.00
+Occupations (%),Recreational Vehicle Service Technicians,Contact With Others,Constant contact with others,29.83,21,08/2025,8.7832,65.2353,https://www.onetonline.org/link/details/49-3092.00
+Occupations (%),"Control and Valve Installers and Repairers, Except Mechanical Door",Contact With Others,Constant contact with others,73.57,33,07/2017,53.1648,87.2169,https://www.onetonline.org/link/details/49-9012.00
+Occupations (%),"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",Contact With Others,Constant contact with others,81.3,16,08/2026,39.8661,96.6099,https://www.onetonline.org/link/details/49-9021.00
+Occupations (%),Home Appliance Repairers,Contact With Others,Constant contact with others,87.48,26,08/2018,64.8537,96.3589,https://www.onetonline.org/link/details/49-9031.00
+Occupations (%),Industrial Machinery Mechanics,Contact With Others,Constant contact with others,41.37,25,08/2021,19.7136,66.9714,https://www.onetonline.org/link/details/49-9041.00
+Occupations (%),"Maintenance Workers, Machinery",Contact With Others,Constant contact with others,38.81,22,08/2024,17.7469,65.0981,https://www.onetonline.org/link/details/49-9043.00
+Occupations (%),Millwrights,Contact With Others,Constant contact with others,63.64,22,08/2024,,,https://www.onetonline.org/link/details/49-9044.00
+Occupations (%),Telecommunications Line Installers and Repairers,Contact With Others,Constant contact with others,85.9,20,08/2026,75.5494,92.3113,https://www.onetonline.org/link/details/49-9052.00
+Occupations (%),Camera and Photographic Equipment Repairers,Contact With Others,Constant contact with others,31.76,19,07/2015,13.9426,57.2028,https://www.onetonline.org/link/details/49-9061.00
+Occupations (%),Medical Equipment Repairers,Contact With Others,Constant contact with others,63.87,27,08/2023,41.0487,81.7811,https://www.onetonline.org/link/details/49-9062.00
+Occupations (%),Musical Instrument Repairers and Tuners,Contact With Others,Constant contact with others,19.05,21,08/2025,,,https://www.onetonline.org/link/details/49-9063.00
+Occupations (%),Watch and Clock Repairers,Contact With Others,Constant contact with others,27.59,18,08/2018,6.6013,67.2611,https://www.onetonline.org/link/details/49-9064.00
+Occupations (%),"Maintenance and Repair Workers, General",Contact With Others,Constant contact with others,75.3,54,08/2021,53.3802,89.0307,https://www.onetonline.org/link/details/49-9071.00
+Occupations (%),Wind Turbine Service Technicians,Contact With Others,Constant contact with others,73.75,30,08/2021,52.2286,87.8371,https://www.onetonline.org/link/details/49-9081.00
+Occupations (%),"Coin, Vending, and Amusement Machine Servicers and Repairers",Contact With Others,Constant contact with others,35.93,26,07/2017,19.5542,56.4038,https://www.onetonline.org/link/details/49-9091.00
+Occupations (%),Commercial Divers,Contact With Others,Constant contact with others,87.17,19,08/2026,66.6469,95.8495,https://www.onetonline.org/link/details/49-9092.00
+Occupations (%),Locksmiths and Safe Repairers,Contact With Others,Constant contact with others,57.69,26,08/2025,,,https://www.onetonline.org/link/details/49-9094.00
+Occupations (%),Riggers,Contact With Others,Constant contact with others,70.5,17,08/2020,31.5590,92.5297,https://www.onetonline.org/link/details/49-9096.00
+Occupations (%),"Helpers--Installation, Maintenance, and Repair Workers",Contact With Others,Constant contact with others,29.71,32,08/2020,12.6033,55.3254,https://www.onetonline.org/link/details/49-9098.00
+Occupations (%),Geothermal Technicians,Contact With Others,Constant contact with others,65.9,22,08/2020,55.9131,74.6429,https://www.onetonline.org/link/details/49-9099.01
+Occupations (%),First-Line Supervisors of Production and Operating Workers,Contact With Others,Constant contact with others,90.21,35,08/2020,77.6985,96.0594,https://www.onetonline.org/link/details/51-1011.00
+Occupations (%),"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",Contact With Others,Constant contact with others,44.2,33,07/2015,19.5713,72.0529,https://www.onetonline.org/link/details/51-2011.00
+Occupations (%),Electromechanical Equipment Assemblers,Contact With Others,Constant contact with others,57.08,22,07/2017,24.8739,84.2296,https://www.onetonline.org/link/details/51-2023.00
+Occupations (%),Engine and Other Machine Assemblers,Contact With Others,Constant contact with others,54.31,38,07/2014,30.7003,76.1371,https://www.onetonline.org/link/details/51-2031.00
+Occupations (%),Structural Metal Fabricators and Fitters,Contact With Others,Constant contact with others,56.95,32,08/2024,46.2693,67.0170,https://www.onetonline.org/link/details/51-2041.00
+Occupations (%),Fiberglass Laminators and Fabricators,Contact With Others,Constant contact with others,49.97,21,08/2020,23.0488,76.9074,https://www.onetonline.org/link/details/51-2051.00
+Occupations (%),Team Assemblers,Contact With Others,Constant contact with others,56.47,33,08/2020,37.1712,73.9851,https://www.onetonline.org/link/details/51-2092.00
+Occupations (%),Bakers,Contact With Others,Constant contact with others,90.41,21,08/2026,74.2529,96.8601,https://www.onetonline.org/link/details/51-3011.00
+Occupations (%),Butchers and Meat Cutters,Contact With Others,Constant contact with others,62.99,24,07/2016,41.8841,80.0835,https://www.onetonline.org/link/details/51-3021.00
+Occupations (%),"Meat, Poultry, and Fish Cutters and Trimmers",Contact With Others,Constant contact with others,46.01,16,07/2017,22.9706,70.8848,https://www.onetonline.org/link/details/51-3022.00
+Occupations (%),Slaughterers and Meat Packers,Contact With Others,Constant contact with others,60.49,16,07/2017,31.7351,83.4517,https://www.onetonline.org/link/details/51-3023.00
+Occupations (%),"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",Contact With Others,Constant contact with others,31.62,26,07/2017,15.2541,54.3056,https://www.onetonline.org/link/details/51-3091.00
+Occupations (%),Food Cooking Machine Operators and Tenders,Contact With Others,Constant contact with others,71.44,20,08/2021,47.5897,87.3324,https://www.onetonline.org/link/details/51-3093.00
+Occupations (%),"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,35.65,19,08/2026,22.3309,51.6302,https://www.onetonline.org/link/details/51-4021.00
+Occupations (%),"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,48.33,17,08/2026,23.7846,73.7090,https://www.onetonline.org/link/details/51-4022.00
+Occupations (%),"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,62.76,28,08/2018,31.6643,85.9776,https://www.onetonline.org/link/details/51-4023.00
+Occupations (%),"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,5.55,17,08/2025,0.9206,27.1190,https://www.onetonline.org/link/details/51-4031.00
+Occupations (%),"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,50.74,32,08/2022,31.6022,69.6571,https://www.onetonline.org/link/details/51-4032.00
+Occupations (%),"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,55.59,21,08/2026,22.4928,84.3724,https://www.onetonline.org/link/details/51-4033.00
+Occupations (%),"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,19.9,25,08/2024,3.8300,60.7687,https://www.onetonline.org/link/details/51-4034.00
+Occupations (%),"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,29.05,22,08/2023,12.4477,54.1111,https://www.onetonline.org/link/details/51-4035.00
+Occupations (%),Machinists,Contact With Others,Constant contact with others,32.37,31,08/2020,14.6471,57.1682,https://www.onetonline.org/link/details/51-4041.00
+Occupations (%),Metal-Refining Furnace Operators and Tenders,Contact With Others,Constant contact with others,46.95,21,08/2018,17.3099,78.9114,https://www.onetonline.org/link/details/51-4051.00
+Occupations (%),"Pourers and Casters, Metal",Contact With Others,Constant contact with others,22.35,22,08/2024,9.4712,44.1800,https://www.onetonline.org/link/details/51-4052.00
+Occupations (%),"Model Makers, Metal and Plastic",Contact With Others,Constant contact with others,32.17,19,08/2025,11.6842,62.9698,https://www.onetonline.org/link/details/51-4061.00
+Occupations (%),"Patternmakers, Metal and Plastic",Contact With Others,Constant contact with others,32.58,19,08/2026,17.9444,51.6473,https://www.onetonline.org/link/details/51-4062.00
+Occupations (%),Foundry Mold and Coremakers,Contact With Others,Constant contact with others,73.68,21,08/2023,42.9137,91.2492,https://www.onetonline.org/link/details/51-4071.00
+Occupations (%),"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,38.92,32,07/2016,20.0619,61.8099,https://www.onetonline.org/link/details/51-4072.00
+Occupations (%),Tool and Die Makers,Contact With Others,Constant contact with others,38.27,18,08/2021,19.0252,62.0626,https://www.onetonline.org/link/details/51-4111.00
+Occupations (%),"Welders, Cutters, Solderers, and Brazers",Contact With Others,Constant contact with others,44.06,43,08/2022,29.5381,59.6763,https://www.onetonline.org/link/details/51-4121.00
+Occupations (%),"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,42.43,26,08/2024,24.6727,62.3844,https://www.onetonline.org/link/details/51-4122.00
+Occupations (%),"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,49.09,24,07/2016,25.6444,72.9476,https://www.onetonline.org/link/details/51-4191.00
+Occupations (%),"Layout Workers, Metal and Plastic",Contact With Others,Constant contact with others,45.13,20,08/2018,19.3462,73.8282,https://www.onetonline.org/link/details/51-4192.00
+Occupations (%),"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",Contact With Others,Constant contact with others,43.84,30,07/2016,23.1358,66.9359,https://www.onetonline.org/link/details/51-4193.00
+Occupations (%),"Tool Grinders, Filers, and Sharpeners",Contact With Others,Constant contact with others,13.09,11,08/2026,2.6292,45.6761,https://www.onetonline.org/link/details/51-4194.00
+Occupations (%),Prepress Technicians and Workers,Contact With Others,Constant contact with others,36.61,31,07/2016,18.0445,60.2452,https://www.onetonline.org/link/details/51-5111.00
+Occupations (%),Printing Press Operators,Contact With Others,Constant contact with others,38.35,21,08/2020,16.6224,65.9906,https://www.onetonline.org/link/details/51-5112.00
+Occupations (%),Print Binding and Finishing Workers,Contact With Others,Constant contact with others,29.74,27,07/2015,11.5146,57.9363,https://www.onetonline.org/link/details/51-5113.00
+Occupations (%),Laundry and Dry-Cleaning Workers,Contact With Others,Constant contact with others,53.18,30,08/2026,25.0552,79.4191,https://www.onetonline.org/link/details/51-6011.00
+Occupations (%),"Pressers, Textile, Garment, and Related Materials",Contact With Others,Constant contact with others,44.54,20,07/2017,16.8833,76.0421,https://www.onetonline.org/link/details/51-6021.00
+Occupations (%),Sewing Machine Operators,Contact With Others,Constant contact with others,38.03,39,07/2017,24.4950,53.7300,https://www.onetonline.org/link/details/51-6031.00
+Occupations (%),Shoe Machine Operators and Tenders,Contact With Others,Constant contact with others,33.9,20,08/2024,12.1616,65.5144,https://www.onetonline.org/link/details/51-6042.00
+Occupations (%),"Tailors, Dressmakers, and Custom Sewers",Contact With Others,Constant contact with others,47.68,22,08/2020,17.9789,79.1213,https://www.onetonline.org/link/details/51-6052.00
+Occupations (%),Textile Bleaching and Dyeing Machine Operators and Tenders,Contact With Others,Constant contact with others,47.36,14,08/2023,16.3431,80.5633,https://www.onetonline.org/link/details/51-6061.00
+Occupations (%),"Textile Cutting Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,17.84,21,08/2019,5.3433,45.5129,https://www.onetonline.org/link/details/51-6062.00
+Occupations (%),"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,37.71,21,08/2023,17.7859,62.8792,https://www.onetonline.org/link/details/51-6063.00
+Occupations (%),"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,46.7,23,08/2019,17.6875,78.1372,https://www.onetonline.org/link/details/51-6064.00
+Occupations (%),"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",Contact With Others,Constant contact with others,56.26,18,08/2019,41.5144,69.9743,https://www.onetonline.org/link/details/51-6091.00
+Occupations (%),Fabric and Apparel Patternmakers,Contact With Others,Constant contact with others,57.05,20,07/2016,28.9022,81.2696,https://www.onetonline.org/link/details/51-6092.00
+Occupations (%),Upholsterers,Contact With Others,Constant contact with others,48.08,18,07/2016,25.3005,71.6879,https://www.onetonline.org/link/details/51-6093.00
+Occupations (%),Cabinetmakers and Bench Carpenters,Contact With Others,Constant contact with others,32.43,17,08/2026,12.3868,61.9594,https://www.onetonline.org/link/details/51-7011.00
+Occupations (%),Furniture Finishers,Contact With Others,Constant contact with others,38.1,21,07/2017,21.4118,58.1653,https://www.onetonline.org/link/details/51-7021.00
+Occupations (%),"Model Makers, Wood",Contact With Others,Constant contact with others,34.45,16,08/2024,8.6695,74.4153,https://www.onetonline.org/link/details/51-7031.00
+Occupations (%),"Sawing Machine Setters, Operators, and Tenders, Wood",Contact With Others,Constant contact with others,50.25,19,07/2013,25.6809,74.7023,https://www.onetonline.org/link/details/51-7041.00
+Occupations (%),"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",Contact With Others,Constant contact with others,43.0,31,07/2015,23.2230,65.2893,https://www.onetonline.org/link/details/51-7042.00
+Occupations (%),Nuclear Power Reactor Operators,Contact With Others,Constant contact with others,68.88,41,07/2014,52.7874,81.4116,https://www.onetonline.org/link/details/51-8011.00
+Occupations (%),Power Distributors and Dispatchers,Contact With Others,Constant contact with others,72.75,18,08/2024,46.3627,89.1854,https://www.onetonline.org/link/details/51-8012.00
+Occupations (%),Power Plant Operators,Contact With Others,Constant contact with others,61.27,18,08/2024,25.3816,88.0331,https://www.onetonline.org/link/details/51-8013.00
+Occupations (%),Biomass Plant Technicians,Contact With Others,Constant contact with others,61.46,47,08/2020,39.4866,79.5811,https://www.onetonline.org/link/details/51-8013.03
+Occupations (%),Hydroelectric Plant Technicians,Contact With Others,Constant contact with others,54.42,32,08/2024,36.0436,71.6653,https://www.onetonline.org/link/details/51-8013.04
+Occupations (%),Stationary Engineers and Boiler Operators,Contact With Others,Constant contact with others,74.52,21,08/2023,44.3356,91.4849,https://www.onetonline.org/link/details/51-8021.00
+Occupations (%),Water and Wastewater Treatment Plant and System Operators,Contact With Others,Constant contact with others,33.33,24,08/2025,,,https://www.onetonline.org/link/details/51-8031.00
+Occupations (%),Gas Plant Operators,Contact With Others,Constant contact with others,51.3,22,08/2023,34.1271,68.1670,https://www.onetonline.org/link/details/51-8092.00
+Occupations (%),"Petroleum Pump System Operators, Refinery Operators, and Gaugers",Contact With Others,Constant contact with others,62.16,26,08/2023,30.0634,86.2603,https://www.onetonline.org/link/details/51-8093.00
+Occupations (%),Biofuels Processing Technicians,Contact With Others,Constant contact with others,75.03,23,07/2016,52.3621,89.1508,https://www.onetonline.org/link/details/51-8099.01
+Occupations (%),"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,69.01,12,08/2026,35.7051,89.9274,https://www.onetonline.org/link/details/51-9012.00
+Occupations (%),"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,35.94,16,08/2024,18.3446,58.3414,https://www.onetonline.org/link/details/51-9021.00
+Occupations (%),"Grinding and Polishing Workers, Hand",Contact With Others,Constant contact with others,42.45,18,08/2023,15.8461,74.2901,https://www.onetonline.org/link/details/51-9022.00
+Occupations (%),"Mixing and Blending Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,50.2,18,08/2023,21.0350,79.2253,https://www.onetonline.org/link/details/51-9023.00
+Occupations (%),"Cutters and Trimmers, Hand",Contact With Others,Constant contact with others,56.31,16,08/2019,25.2409,83.1105,https://www.onetonline.org/link/details/51-9031.00
+Occupations (%),"Cutting and Slicing Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,68.43,17,08/2026,31.7638,90.9858,https://www.onetonline.org/link/details/51-9032.00
+Occupations (%),"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,47.33,40,07/2016,24.3396,71.5165,https://www.onetonline.org/link/details/51-9041.00
+Occupations (%),"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",Contact With Others,Constant contact with others,40.75,24,07/2015,17.4276,69.1502,https://www.onetonline.org/link/details/51-9051.00
+Occupations (%),"Inspectors, Testers, Sorters, Samplers, and Weighers",Contact With Others,Constant contact with others,56.89,21,08/2020,34.2676,76.9673,https://www.onetonline.org/link/details/51-9061.00
+Occupations (%),Jewelers and Precious Stone and Metal Workers,Contact With Others,Constant contact with others,52.71,18,08/2025,27.2944,76.7976,https://www.onetonline.org/link/details/51-9071.00
+Occupations (%),Gem and Diamond Workers,Contact With Others,Constant contact with others,74.11,14,08/2026,38.5794,92.8818,https://www.onetonline.org/link/details/51-9071.06
+Occupations (%),Dental Laboratory Technicians,Contact With Others,Constant contact with others,24.34,21,08/2022,12.8050,41.3498,https://www.onetonline.org/link/details/51-9081.00
+Occupations (%),Medical Appliance Technicians,Contact With Others,Constant contact with others,61.66,15,08/2026,44.0497,76.6654,https://www.onetonline.org/link/details/51-9082.00
+Occupations (%),Ophthalmic Laboratory Technicians,Contact With Others,Constant contact with others,46.51,28,07/2015,22.5962,72.1407,https://www.onetonline.org/link/details/51-9083.00
+Occupations (%),Packaging and Filling Machine Operators and Tenders,Contact With Others,Constant contact with others,57.03,30,07/2017,27.7317,82.1174,https://www.onetonline.org/link/details/51-9111.00
+Occupations (%),"Painting, Coating, and Decorating Workers",Contact With Others,Constant contact with others,36.48,19,08/2019,10.5298,73.7084,https://www.onetonline.org/link/details/51-9123.00
+Occupations (%),"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,30.93,37,08/2022,12.0287,59.4648,https://www.onetonline.org/link/details/51-9124.00
+Occupations (%),Semiconductor Processing Technicians,Contact With Others,Constant contact with others,20.46,14,08/2026,3.6820,63.3932,https://www.onetonline.org/link/details/51-9141.00
+Occupations (%),Photographic Process Workers and Processing Machine Operators,Contact With Others,Constant contact with others,63.7,19,07/2017,33.6948,85.8303,https://www.onetonline.org/link/details/51-9151.00
+Occupations (%),Computer Numerically Controlled Tool Operators,Contact With Others,Constant contact with others,50.99,32,08/2023,33.5076,68.2371,https://www.onetonline.org/link/details/51-9161.00
+Occupations (%),Computer Numerically Controlled Tool Programmers,Contact With Others,Constant contact with others,18.28,24,08/2025,7.2164,39.1486,https://www.onetonline.org/link/details/51-9162.00
+Occupations (%),Adhesive Bonding Machine Operators and Tenders,Contact With Others,Constant contact with others,83.29,22,07/2015,56.9198,94.9519,https://www.onetonline.org/link/details/51-9191.00
+Occupations (%),Cooling and Freezing Equipment Operators and Tenders,Contact With Others,Constant contact with others,29.3,20,07/2017,7.6868,67.3443,https://www.onetonline.org/link/details/51-9193.00
+Occupations (%),Etchers and Engravers,Contact With Others,Constant contact with others,39.89,23,07/2017,20.3526,63.2745,https://www.onetonline.org/link/details/51-9194.00
+Occupations (%),"Stone Cutters and Carvers, Manufacturing",Contact With Others,Constant contact with others,31.28,32,07/2015,10.7979,63.1128,https://www.onetonline.org/link/details/51-9195.03
+Occupations (%),"Glass Blowers, Molders, Benders, and Finishers",Contact With Others,Constant contact with others,17.39,23,08/2026,,,https://www.onetonline.org/link/details/51-9195.04
+Occupations (%),"Potters, Manufacturing",Contact With Others,Constant contact with others,22.46,17,08/2020,7.8511,49.6057,https://www.onetonline.org/link/details/51-9195.05
+Occupations (%),"Paper Goods Machine Setters, Operators, and Tenders",Contact With Others,Constant contact with others,71.47,27,08/2018,48.8099,86.8109,https://www.onetonline.org/link/details/51-9196.00
+Occupations (%),Tire Builders,Contact With Others,Constant contact with others,41.54,17,08/2020,25.3221,59.8226,https://www.onetonline.org/link/details/51-9197.00
+Occupations (%),Helpers--Production Workers,Contact With Others,Constant contact with others,46.99,21,08/2026,25.7783,69.3538,https://www.onetonline.org/link/details/51-9198.00
+Occupations (%),Aircraft Cargo Handling Supervisors,Contact With Others,Constant contact with others,89.07,18,07/2016,72.5598,96.1708,https://www.onetonline.org/link/details/53-1041.00
+Occupations (%),"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",Contact With Others,Constant contact with others,94.49,19,08/2024,74.3734,99.0224,https://www.onetonline.org/link/details/53-1042.00
+Occupations (%),Recycling Coordinators,Contact With Others,Constant contact with others,68.85,19,07/2014,38.1534,88.7894,https://www.onetonline.org/link/details/53-1042.01
+Occupations (%),First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Contact With Others,Constant contact with others,92.15,17,08/2023,73.4421,98.0318,https://www.onetonline.org/link/details/53-1043.00
+Occupations (%),First-Line Supervisors of Passenger Attendants,Contact With Others,Constant contact with others,65.51,15,08/2026,30.4519,89.1739,https://www.onetonline.org/link/details/53-1044.00
+Occupations (%),"Airline Pilots, Copilots, and Flight Engineers",Contact With Others,Constant contact with others,75.05,30,08/2021,54.0359,88.5024,https://www.onetonline.org/link/details/53-2011.00
+Occupations (%),Commercial Pilots,Contact With Others,Constant contact with others,39.44,19,08/2024,23.2285,58.3677,https://www.onetonline.org/link/details/53-2012.00
+Occupations (%),Air Traffic Controllers,Contact With Others,Constant contact with others,86.92,53,07/2014,67.4127,95.5224,https://www.onetonline.org/link/details/53-2021.00
+Occupations (%),Airfield Operations Specialists,Contact With Others,Constant contact with others,92.53,25,08/2021,69.3809,98.5453,https://www.onetonline.org/link/details/53-2022.00
+Occupations (%),Flight Attendants,Contact With Others,Constant contact with others,88.58,23,08/2021,60.2539,97.5444,https://www.onetonline.org/link/details/53-2031.00
+Occupations (%),"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",Contact With Others,Constant contact with others,85.07,23,08/2026,38.6867,98.0926,https://www.onetonline.org/link/details/53-3011.00
+Occupations (%),Heavy and Tractor-Trailer Truck Drivers,Contact With Others,Constant contact with others,49.76,42,08/2022,32.3367,67.2392,https://www.onetonline.org/link/details/53-3032.00
+Occupations (%),Light Truck Drivers,Contact With Others,Constant contact with others,78.96,29,08/2023,50.4995,93.2454,https://www.onetonline.org/link/details/53-3033.00
+Occupations (%),"Bus Drivers, School",Contact With Others,Constant contact with others,67.17,32,08/2026,39.4828,86.5185,https://www.onetonline.org/link/details/53-3051.00
+Occupations (%),"Bus Drivers, Transit and Intercity",Contact With Others,Constant contact with others,74.32,34,08/2018,45.8672,90.8148,https://www.onetonline.org/link/details/53-3052.00
+Occupations (%),Shuttle Drivers and Chauffeurs,Contact With Others,Constant contact with others,62.74,23,08/2025,50.6403,73.4285,https://www.onetonline.org/link/details/53-3053.00
+Occupations (%),Locomotive Engineers,Contact With Others,Constant contact with others,48.85,20,08/2026,21.1303,77.2912,https://www.onetonline.org/link/details/53-4011.00
+Occupations (%),"Rail Yard Engineers, Dinkey Operators, and Hostlers",Contact With Others,Constant contact with others,68.01,30,08/2021,43.5871,85.3996,https://www.onetonline.org/link/details/53-4013.00
+Occupations (%),"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",Contact With Others,Constant contact with others,48.13,17,08/2026,30.2031,66.5559,https://www.onetonline.org/link/details/53-4022.00
+Occupations (%),Subway and Streetcar Operators,Contact With Others,Constant contact with others,68.09,29,08/2021,39.1528,87.6183,https://www.onetonline.org/link/details/53-4041.00
+Occupations (%),Sailors and Marine Oilers,Contact With Others,Constant contact with others,45.9,15,08/2026,26.9425,66.1186,https://www.onetonline.org/link/details/53-5011.00
+Occupations (%),"Captains, Mates, and Pilots of Water Vessels",Contact With Others,Constant contact with others,68.52,84,08/2022,53.7897,80.2761,https://www.onetonline.org/link/details/53-5021.00
+Occupations (%),Motorboat Operators,Contact With Others,Constant contact with others,54.3,16,08/2023,27.2482,79.0387,https://www.onetonline.org/link/details/53-5022.00
+Occupations (%),Ship Engineers,Contact With Others,Constant contact with others,43.02,15,08/2024,19.6169,70.0267,https://www.onetonline.org/link/details/53-5031.00
+Occupations (%),Bridge and Lock Tenders,Contact With Others,Constant contact with others,55.0,20,08/2020,,,https://www.onetonline.org/link/details/53-6011.00
+Occupations (%),Parking Attendants,Contact With Others,Constant contact with others,75.51,23,07/2015,52.7308,89.4963,https://www.onetonline.org/link/details/53-6021.00
+Occupations (%),Automotive and Watercraft Service Attendants,Contact With Others,Constant contact with others,76.81,29,07/2016,37.8460,94.7435,https://www.onetonline.org/link/details/53-6031.00
+Occupations (%),Aircraft Service Attendants,Contact With Others,Constant contact with others,57.17,14,08/2026,23.7424,85.1258,https://www.onetonline.org/link/details/53-6032.00
+Occupations (%),Traffic Technicians,Contact With Others,Constant contact with others,41.22,12,08/2026,26.0012,58.3236,https://www.onetonline.org/link/details/53-6041.00
+Occupations (%),Aviation Inspectors,Contact With Others,Constant contact with others,49.76,16,08/2021,25.4157,74.2137,https://www.onetonline.org/link/details/53-6051.01
+Occupations (%),"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation",Contact With Others,Constant contact with others,72.52,14,08/2026,41.5703,90.7331,https://www.onetonline.org/link/details/53-6051.07
+Occupations (%),Conveyor Operators and Tenders,Contact With Others,Constant contact with others,11.74,12,08/2026,1.8918,47.8739,https://www.onetonline.org/link/details/53-7011.00
+Occupations (%),Dredge Operators,Contact With Others,Constant contact with others,42.75,20,06/2008,13.6781,77.8778,https://www.onetonline.org/link/details/53-7031.00
+Occupations (%),Hoist and Winch Operators,Contact With Others,Constant contact with others,29.86,13,08/2026,6.5352,72.1521,https://www.onetonline.org/link/details/53-7041.00
+Occupations (%),Cleaners of Vehicles and Equipment,Contact With Others,Constant contact with others,42.7,16,08/2022,20.6350,68.1065,https://www.onetonline.org/link/details/53-7061.00
+Occupations (%),"Laborers and Freight, Stock, and Material Movers, Hand",Contact With Others,Constant contact with others,56.84,27,08/2024,41.0721,71.3400,https://www.onetonline.org/link/details/53-7062.00
+Occupations (%),Recycling and Reclamation Workers,Contact With Others,Constant contact with others,51.55,29,07/2012,25.9043,76.4021,https://www.onetonline.org/link/details/53-7062.04
+Occupations (%),Machine Feeders and Offbearers,Contact With Others,Constant contact with others,31.92,39,07/2016,18.8973,48.5422,https://www.onetonline.org/link/details/53-7063.00
+Occupations (%),"Packers and Packagers, Hand",Contact With Others,Constant contact with others,64.67,22,08/2020,37.6900,84.7054,https://www.onetonline.org/link/details/53-7064.00
+Occupations (%),Stockers and Order Fillers,Contact With Others,Constant contact with others,67.54,31,08/2026,45.1929,83.9997,https://www.onetonline.org/link/details/53-7065.00
+Occupations (%),Gas Compressor and Gas Pumping Station Operators,Contact With Others,Constant contact with others,40.26,18,07/2017,21.9486,61.7654,https://www.onetonline.org/link/details/53-7071.00
+Occupations (%),"Pump Operators, Except Wellhead Pumpers",Contact With Others,Constant contact with others,49.28,29,08/2021,35.8334,62.8380,https://www.onetonline.org/link/details/53-7072.00
+Occupations (%),Refuse and Recyclable Material Collectors,Contact With Others,Constant contact with others,22.13,19,08/2023,7.5276,49.8162,https://www.onetonline.org/link/details/53-7081.00
+Occupations (%),"Tank Car, Truck, and Ship Loaders",Contact With Others,Constant contact with others,72.34,32,08/2019,33.0761,93.2595,https://www.onetonline.org/link/details/53-7121.00
+Work context,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Contact With Others,Constant contact with others,96.82,31,08/2026,89.4691,99.0925,https://www.onetonline.org/link/details/41-3091.00
+Work context,Billing and Posting Clerks,Contact With Others,Constant contact with others,55.52,30,08/2026,38.9295,70.9606,https://www.onetonline.org/link/details/43-3021.00
+Work context,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",E-Mail,Every day,88.4,31,08/2026,64.2714,96.9969,https://www.onetonline.org/link/details/41-3091.00
+Work context,Billing and Posting Clerks,E-Mail,Every day,73.04,29,08/2026,42.5818,90.8231,https://www.onetonline.org/link/details/43-3021.00
+Work context,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Face-to-Face Discussions with Individuals and Within Teams,Every day,70.42,28,08/2026,31.1417,92.6094,https://www.onetonline.org/link/details/41-3091.00
+Work context,Billing and Posting Clerks,Face-to-Face Discussions with Individuals and Within Teams,Every day,57.31,30,08/2026,39.8424,73.1217,https://www.onetonline.org/link/details/43-3021.00
+Work context,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Written Letters and Memos,Every day,17.11,30,08/2026,5.4767,42.3774,https://www.onetonline.org/link/details/41-3091.00
+Work context,Billing and Posting Clerks,Written Letters and Memos,Every day,7.89,30,08/2026,1.6645,30.2425,https://www.onetonline.org/link/details/43-3021.00
+Work context,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Telephone Conversations,Every day,89.04,30,08/2026,60.8875,97.6973,https://www.onetonline.org/link/details/41-3091.00
+Work context,Billing and Posting Clerks,Telephone Conversations,Every day,58.12,30,08/2026,41.9095,72.7504,https://www.onetonline.org/link/details/43-3021.00
+Work context,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Work With or Contribute to a Work Group or Team,Extremely important,70.06,30,08/2026,41.7877,88.4085,https://www.onetonline.org/link/details/41-3091.00
+Work context,Billing and Posting Clerks,Work With or Contribute to a Work Group or Team,Extremely important,59.46,30,08/2026,41.5084,75.1899,https://www.onetonline.org/link/details/43-3021.00
+Response distribution (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Contact With Others,No contact with others,0.0,31,08/2026,,,https://www.onetonline.org/link/details/41-3091.00
+Response distribution (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Contact With Others,Occasional contact with others,0.0,31,08/2026,,,https://www.onetonline.org/link/details/41-3091.00
+Response distribution (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Contact With Others,Contact with others about half the time,1.45,31,08/2026,0.2064,9.4815,https://www.onetonline.org/link/details/41-3091.00
+Response distribution (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Contact With Others,Contact with others most of the time,1.73,31,08/2026,0.4140,6.9257,https://www.onetonline.org/link/details/41-3091.00
+Response distribution (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Contact With Others,Constant contact with others,96.82,31,08/2026,89.4691,99.0925,https://www.onetonline.org/link/details/41-3091.00
+Importance (1 to 5),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Consult with clients after sales or contract signings to resolve problems and provide ongoing support.,Incumbent,4.4,81,08/2026,,,https://www.onetonline.org/link/details/41-3091.00
+Importance (1 to 5),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel","Answer customers' questions about services, prices, availability, or credit terms.",Incumbent,4.37,85,08/2026,,,https://www.onetonline.org/link/details/41-3091.00
+Importance (1 to 5),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Develop sales presentations or proposals to explain service specifications.,Incumbent,4.35,71,08/2026,,,https://www.onetonline.org/link/details/41-3091.00
+Importance (1 to 5),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Create forms or agreements to complete sales.,Incumbent,4.25,76,08/2026,,,https://www.onetonline.org/link/details/41-3091.00
+BLS,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Employment,,"1,272,700",,2025,,,https://www.onetonline.org/link/summary/41-3091.00
+BLS,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Annual openings,,"115,700",,2025-35,,,https://www.onetonline.org/link/summary/41-3091.00
+BLS,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Annual median,,"$69,990",,2025,,,https://www.onetonline.org/link/summary/41-3091.00
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Ohio,25th,"$42,320",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=OH
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Ohio,Median,"$59,390",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=OH
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Ohio,75th,"$82,420",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=OH
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Florida,25th,"$44,050",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=FL
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Florida,Median,"$60,660",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=FL
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Florida,75th,"$84,980",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=FL
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Texas,25th,"$45,090",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=TX
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Texas,Median,"$61,680",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=TX
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Texas,75th,"$88,120",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=TX
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",North Carolina,25th,"$45,940",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=NC
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",North Carolina,Median,"$62,620",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=NC
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",North Carolina,75th,"$97,210",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=NC
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Pennsylvania,25th,"$47,570",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=PA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Pennsylvania,Median,"$64,480",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=PA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Pennsylvania,75th,"$97,370",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=PA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Illinois,25th,"$49,120",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=IL
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Illinois,Median,"$66,900",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=IL
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Illinois,75th,"$99,900",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=IL
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Arizona,25th,"$50,260",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=AZ
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Arizona,Median,"$72,920",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=AZ
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Arizona,75th,"$98,790",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=AZ
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Georgia,25th,"$48,670",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=GA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Georgia,Median,"$75,280",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=GA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Georgia,75th,"$104,070",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=GA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Colorado,25th,"$59,810",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=CO
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Colorado,Median,"$79,810",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=CO
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Colorado,75th,"$115,560",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=CO
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Washington,25th,"$60,640",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=WA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Washington,Median,"$79,920",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=WA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Washington,75th,"$108,600",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=WA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",California,25th,"$53,800",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=CA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",California,Median,"$80,850",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=CA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",California,75th,"$121,590",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=CA
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",New York,25th,"$61,340",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=NY
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",New York,Median,"$92,190",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=NY
+Annual pay,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",New York,75th,"$133,580",,2025,,,https://www.onetonline.org/link/localwages/41-3091.00?st=NY
