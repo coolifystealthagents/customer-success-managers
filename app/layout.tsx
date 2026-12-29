@@ -10,6 +10,7 @@ const geist = Geist({ subsets: ['latin'], display: 'swap' });
 import './experience.css';
 
 import "./site-chrome-fixes.css";
+import "./typography.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(`https://${site.domain}`),

@@ -1,0 +1,163 @@
+/* Editorial typography for the homepage and the main services page. */
+@font-face {
+  font-family: Newsreader;
+  src: url('/fonts/typography/newsreader-var.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Newsreader;
+  src: url('/fonts/typography/newsreader-italic.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: Inter;
+  src: url('/fonts/typography/inter-var.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+body:has([data-typography-page]) {
+  --editorial-sans: Inter, Arial, sans-serif;
+  --editorial-serif: Newsreader, Georgia, serif;
+  --editorial-services-serif: Georgia, serif;
+  --editorial-body-size: 16px;
+  --editorial-body-leading: 1.625;
+}
+
+body:has([data-typography-page]) main {
+  font-family: var(--editorial-sans);
+  font-size: var(--editorial-body-size);
+  line-height: var(--editorial-body-leading);
+}
+body:has([data-typography-page="home"]) main {
+  --editorial-heading: var(--editorial-serif);
+  --editorial-h1-size: clamp(38px, 4.4vw, 64px);
+  --editorial-h1-weight: 500;
+  --editorial-h1-leading: 1.07;
+  --editorial-h2-weight: 500;
+  --editorial-h2-leading: 1.12;
+  --editorial-h3-size: clamp(22px, 2vw, 28px);
+  --editorial-h3-weight: 550;
+  --editorial-h3-leading: 1.25;
+}
+body:has([data-typography-page="services"]) main {
+  --editorial-heading: var(--editorial-services-serif);
+  --editorial-h1-size: clamp(36px, 3.9vw, 56px);
+  --editorial-h1-weight: 700;
+  --editorial-h1-leading: 1.10;
+  --editorial-h2-weight: 700;
+  --editorial-h2-leading: 1.16;
+  --editorial-h3-size: clamp(20px, 1.75vw, 24px);
+  --editorial-h3-weight: 650;
+  --editorial-h3-leading: 1.35;
+}
+
+/* Route-level rules supersede existing responsive heading scales. */
+body:has([data-typography-page]) main h1 {
+  font-family: var(--editorial-heading) !important;
+  font-size: var(--editorial-h1-size) !important;
+  font-weight: var(--editorial-h1-weight) !important;
+  line-height: var(--editorial-h1-leading) !important;
+  letter-spacing: -0.035em !important;
+  max-width: 100%;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+body:has([data-typography-page]) main h2 {
+  font-family: var(--editorial-heading) !important;
+  font-size: clamp(28px, 3.1vw, 44px) !important;
+  font-weight: var(--editorial-h2-weight) !important;
+  line-height: var(--editorial-h2-leading) !important;
+  letter-spacing: -0.03em !important;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+body:has([data-typography-page]) main h3 {
+  font-family: var(--editorial-serif) !important;
+  font-size: var(--editorial-h3-size) !important;
+  font-weight: var(--editorial-h3-weight) !important;
+  line-height: var(--editorial-h3-leading) !important;
+  letter-spacing: -0.02em !important;
+  overflow-wrap: break-word;
+}
+body:has([data-typography-page]) main h1 em {
+  font-family: inherit;
+  font-weight: inherit;
+  font-style: italic;
+}
+body:has([data-typography-page]) main p:not(.eyebrow, .rf-eyebrow, .as-kicker, .kicker, .micro, .review-source, .nx-label, .ops-label, [class*="kicker"], [class*="Kicker"], [class*="label"], [class*="Label"]) {
+  font-family: var(--editorial-sans);
+  font-size: var(--editorial-body-size);
+  font-weight: 400;
+  line-height: var(--editorial-body-leading);
+}
+body:has([data-typography-page]) main :is(h1 + p, .lead, .lede, .rf-lead, .as-lead) {
+  font-size: clamp(17px, 1.3vw, 18px) !important;
+  line-height: var(--editorial-body-leading) !important;
+  font-weight: 400;
+}
+body:has([data-typography-page]) main :is(.eyebrow, .kicker, .rf-eyebrow, .as-kicker) {
+  font-family: var(--editorial-sans);
+  font-size: 12px !important;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+}
+body:has([data-typography-page]) main :is(.button, .btn, .rf-button, .as-button, .text-link, .rf-link, .as-text-link) {
+  font-family: var(--editorial-sans);
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+body:has([data-typography-page]) header nav a {
+  font-family: var(--editorial-sans);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+body:has([data-typography-page]) main { --body: var(--editorial-sans); --heading: var(--editorial-heading); }
+body:has([data-typography-page="services"]) .services-hero h1 { max-width: 100%; }
+body:has([data-typography-page]) main .service-filters button { font-family: var(--editorial-sans); font-size: 14px; font-weight: 600; }
+
+/* The existing route-specific labels, descriptions and interactive controls use Inter. */
+body:has([data-typography-page]) main :is(.nx-label,.ops-label,.dv-kicker,.hero-eyebrow,.section-eyebrow,[class*="kicker"],[class*="Kicker"]) {
+  font-family: var(--editorial-sans) !important;
+  font-size: 12px !important;
+  font-weight: 650;
+  letter-spacing: .06em;
+  line-height: 1.4;
+}
+body:has([data-typography-page]) main :is(.nx-lead,.da-lead,.dv-lead,.hero-lead,.home-hero-lede,.services-hero-lede,.hero-copy > p,.services-hero-copy > p,.dv-hero-copy > p) {
+  font-family: var(--editorial-sans) !important;
+  font-size: clamp(17px, 1.3vw, 18px) !important;
+  font-weight: 400;
+  line-height: var(--editorial-body-leading) !important;
+}
+body:has([data-typography-page]) main :is(a[class*="btn"],a[class*="button"],a[class*="Button"],a[class*="Cta"],a[id^="cta-"],.nx-text-link,.dv-text-link,.ops-button,.btn-outline) {
+  font-family: var(--editorial-sans);
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+body:has([data-typography-page]) main :is(.service-filters,.filters,.category-nav,.categoryNav,.service-categories,.nx-filter) :is(a,button) {
+  font-family: var(--editorial-sans);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+body:has([data-typography-page]) nav[aria-label="Mobile navigation"] a {
+  font-family: var(--editorial-sans);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+body:has([data-typography-page]) button[aria-label="Close navigation menu"] { z-index: 61; }
+body:has([data-typography-page]) [role="dialog"][aria-label="Navigation menu"] { z-index: 62; }
+
+body:has([data-typography-page]) main :is(.nx-page-hero,.rx-success-hero) h1 { text-transform: none; }
