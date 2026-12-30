@@ -9,7 +9,7 @@ const csp = [
   "style-src 'self' 'unsafe-inline'",
   "script-src https://databull.stealthagents.us 'self' 'unsafe-inline' https://acrtracking.stealthagents.us https://static.cloudflareinsights.com",
   "connect-src https://databull.stealthagents.us 'self' https://acrtracking.stealthagents.us https://cloudflareinsights.com",
-  "frame-src 'self' https://go.oncehub.com https://*.oncehub.com",
+  "frame-src https://www.youtube-nocookie.com/embed/ZjVmnKhruqo 'self' https://go.oncehub.com https://*.oncehub.com",
   "upgrade-insecure-requests",
 ].join('; ');
 
